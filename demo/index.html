@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AniLuma4K · Local video player</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./demo.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>AniLuma<span>4K</span></h1>
+      <input id="file" type="file" accept="video/*" hidden>
+      <button type="button" id="open">Open video</button>
+    </header>
+    <div id="stage">
+      <video playsinline preload="auto" aria-label="Local video"></video>
+      <div id="empty">
+        <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1">
+              <stop stop-color="#111632"/><stop offset=".58" stop-color="#4b507c"/>
+              <stop offset=".9" stop-color="#ef998e"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#sky)" d="M0 0H800V450H0z"/>
+          <circle cx="600" cy="176" r="54" fill="#ffe6cb"/>
+          <g fill="#ffe6cb">
+            <circle cx="126" cy="81" r="1.2"/><circle cx="94" cy="128" r=".8"/><circle cx="673" cy="68" r="1.2"/>
+            <circle cx="533" cy="98" r=".9"/><circle cx="339" cy="56" r=".9"/><circle cx="197" cy="149" r=".6"/>
+          </g>
+          <path fill="#a595aa" d="M430 198l150-6 24-4 129 3 67-1v4l-97 1-51-1zM0 247l171-4 101 4-198 2z"/>
+          <path fill="#424369" d="M0 263l114 14 94 34 61-6 88 28 158-64 28 8 26-13 74 12 69-28 88-7v209H0z"/>
+          <path fill="#292c51" d="M0 198l73 43 51 8 62 40 31 9 51 26 118 38 98-25 65-10 34-24 58-3 55-19 104-45v214H0z"/>
+          <path fill="#151931" d="M0 257l73 34 27 3 53 24 34 5 69 39 183 40 97-30 107-17 86-45 71-16v156H0z"/>
+          <g stroke="#11152a" fill="none">
+            <path stroke-width="6" d="M90 174l7 152m85-106 5 114"/>
+            <path stroke-width="3" d="M70 189h42m53 42h35"/>
+            <path d="M-12 118q64 57 91 68 65 41 91 42 270 116 658-118M-12 115q75 64 115 71 54 35 94 42 263 100 647-118"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="transport">
+      <button type="button" id="play" aria-label="Play" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg>
+      </button>
+      <input type="range" id="seek" min="0" max="1" step="0.05" value="0" aria-label="Playback position" disabled>
+      <output id="clock" for="seek">0:00 / 0:00</output>
+    </div>
+    <div class="settings">
+      <label for="mode">Upscaling</label>
+      <select id="mode">
+        <option value="off">Off</option>
+        <option value="fast">Fast</option>
+        <option value="balanced">Balanced</option>
+        <option value="quality" selected>Quality</option>
+      </select>
+      <label for="hdr">HDR</label>
+      <div class="strength">
+        <input id="hdr" type="range" min="0" max="100" step="1" value="0">
+        <output id="percent" for="hdr">Off</output>
+      </div>
+    </div>
+    <p id="status" role="status">Video stays on this device.</p>
+  </main>
+</body>
+</html>

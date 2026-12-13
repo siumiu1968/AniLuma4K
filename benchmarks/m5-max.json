@@ -1,0 +1,251 @@
+{
+  "hardware": "Apple M5 Max",
+  "system": "macOS 27.3",
+  "browser": "Chrome 159.0.8154.58",
+  "input": "H.264 testsrc2, 1920x1080 at 24000/1001 fps",
+  "mode": "quality",
+  "hdrStrength": 100,
+  "devicePixelRatio": 2,
+  "scenarios": [
+    {
+      "width": 3840,
+      "height": 2160,
+      "runs": [
+        {
+          "variant": "previous",
+          "durationMs": 12037,
+          "frames": 289,
+          "dropped": 0,
+          "processEnergyNanojoules": 6577834617,
+          "gpuTimeNs": 2414613668,
+          "trackedTextureBytes": 779961096,
+          "computePipelines": 38
+        },
+        {
+          "variant": "optimized",
+          "durationMs": 12035,
+          "frames": 289,
+          "dropped": 0,
+          "processEnergyNanojoules": 4172002649,
+          "gpuTimeNs": 1786176125,
+          "trackedTextureBytes": 448185096,
+          "computePipelines": 21
+        },
+        {
+          "variant": "optimized",
+          "durationMs": 12034,
+          "frames": 289,
+          "dropped": 0,
+          "processEnergyNanojoules": 4415082693,
+          "gpuTimeNs": 1769230584,
+          "trackedTextureBytes": 448185096,
+          "computePipelines": 21
+        },
+        {
+          "variant": "previous",
+          "durationMs": 12033,
+          "frames": 289,
+          "dropped": 0,
+          "processEnergyNanojoules": 5680930024,
+          "gpuTimeNs": 1818136624,
+          "trackedTextureBytes": 779961096,
+          "computePipelines": 38
+        },
+        {
+          "variant": "optimized",
+          "durationMs": 12039,
+          "frames": 289,
+          "dropped": 0,
+          "processEnergyNanojoules": 4610347920,
+          "gpuTimeNs": 1875437125,
+          "trackedTextureBytes": 448185096,
+          "computePipelines": 21
+        },
+        {
+          "variant": "previous",
+          "durationMs": 12031,
+          "frames": 290,
+          "dropped": 0,
+          "processEnergyNanojoules": 5725124737,
+          "gpuTimeNs": 1851228208,
+          "trackedTextureBytes": 779961096,
+          "computePipelines": 38
+        },
+        {
+          "variant": "previous",
+          "durationMs": 12032,
+          "frames": 289,
+          "dropped": 0,
+          "processEnergyNanojoules": 6450649684,
+          "gpuTimeNs": 1715139833,
+          "trackedTextureBytes": 779961096,
+          "computePipelines": 38
+        },
+        {
+          "variant": "optimized",
+          "durationMs": 12035,
+          "frames": 289,
+          "dropped": 0,
+          "processEnergyNanojoules": 5243130197,
+          "gpuTimeNs": 1531115375,
+          "trackedTextureBytes": 448185096,
+          "computePipelines": 21
+        }
+      ]
+    },
+    {
+      "width": 3472,
+      "height": 1954,
+      "runs": [
+        {
+          "variant": "optimized",
+          "durationMs": 14029,
+          "frames": 336,
+          "dropped": 0,
+          "processEnergyNanojoules": 6076423529,
+          "gpuTimeNs": 2066576916,
+          "trackedTextureBytes": 502459400,
+          "computePipelines": 21
+        },
+        {
+          "variant": "previous",
+          "durationMs": 14030,
+          "frames": 337,
+          "dropped": 0,
+          "processEnergyNanojoules": 8669232684,
+          "gpuTimeNs": 2312865666,
+          "trackedTextureBytes": 834235400,
+          "computePipelines": 38
+        },
+        {
+          "variant": "previous",
+          "durationMs": 14031,
+          "frames": 336,
+          "dropped": 0,
+          "processEnergyNanojoules": 9098418677,
+          "gpuTimeNs": 2305143793,
+          "trackedTextureBytes": 834235400,
+          "computePipelines": 38
+        },
+        {
+          "variant": "optimized",
+          "durationMs": 14032,
+          "frames": 337,
+          "dropped": 0,
+          "processEnergyNanojoules": 5620822669,
+          "gpuTimeNs": 1968528501,
+          "trackedTextureBytes": 502459400,
+          "computePipelines": 21
+        },
+        {
+          "variant": "previous",
+          "durationMs": 14024,
+          "frames": 336,
+          "dropped": 0,
+          "processEnergyNanojoules": 8480546495,
+          "gpuTimeNs": 2124210874,
+          "trackedTextureBytes": 834235400,
+          "computePipelines": 38
+        },
+        {
+          "variant": "optimized",
+          "durationMs": 14034,
+          "frames": 336,
+          "dropped": 0,
+          "processEnergyNanojoules": 6126150215,
+          "gpuTimeNs": 2065129374,
+          "trackedTextureBytes": 502459400,
+          "computePipelines": 21
+        },
+        {
+          "variant": "optimized",
+          "durationMs": 14043,
+          "frames": 337,
+          "dropped": 0,
+          "processEnergyNanojoules": 5894277596,
+          "gpuTimeNs": 1977488833,
+          "trackedTextureBytes": 502459400,
+          "computePipelines": 21
+        },
+        {
+          "variant": "previous",
+          "durationMs": 14040,
+          "frames": 337,
+          "dropped": 0,
+          "processEnergyNanojoules": 7991886537,
+          "gpuTimeNs": 2141371208,
+          "trackedTextureBytes": 834235400,
+          "computePipelines": 38
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "outputComparison": {
+      "cases": [
+        [
+          1920,
+          1080,
+          1920,
+          1080
+        ],
+        [
+          1920,
+          1080,
+          2648,
+          1490
+        ],
+        [
+          1920,
+          1080,
+          3840,
+          2160
+        ],
+        [
+          1280,
+          720,
+          2560,
+          1440
+        ],
+        [
+          853,
+          479,
+          1440,
+          810
+        ],
+        [
+          1333,
+          711,
+          1976,
+          1054
+        ],
+        [
+          1920,
+          1080,
+          3472,
+          1954
+        ]
+      ],
+      "frames": 35,
+      "differentValues": 0
+    },
+    "lutComparison": {
+      "samples": 12,
+      "values": 1724976,
+      "changed": 0
+    },
+    "soak": {
+      "intervals": 180,
+      "initialDropCount": 3,
+      "finalDropCount": 3,
+      "frames": 4368,
+      "modes": [
+        "quality"
+      ],
+      "hdrSamples": 180,
+      "deviceLoss": 0,
+      "errors": 0,
+      "dpr": 2
+    }
+  }
+}
