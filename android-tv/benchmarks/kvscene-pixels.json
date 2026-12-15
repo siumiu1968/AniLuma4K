@@ -1,0 +1,86 @@
+{
+  "n_source_blocks": 57600,
+  "lattice": 17,
+  "curve": "square-root",
+  "code_values": {
+    "Y": {
+      "min": 225,
+      "max": 606,
+      "distinct": 368,
+      "not_divisible_by_four_pct": 68.82
+    },
+    "Cb": {
+      "min": 431,
+      "max": 544,
+      "distinct": 110,
+      "not_divisible_by_four_pct": 66.506
+    },
+    "Cr": {
+      "min": 474,
+      "max": 527,
+      "distinct": 54,
+      "not_divisible_by_four_pct": 61.15
+    }
+  },
+  "error_codes_vs_float32": {
+    "Y": {
+      "mae": 0.0752,
+      "p95": 1.0,
+      "p99": 1.0,
+      "worst": 1.0
+    },
+    "Cb": {
+      "mae": 0.0389,
+      "p95": 0.0,
+      "p99": 1.0,
+      "worst": 1.0
+    },
+    "Cr": {
+      "mae": 0.0259,
+      "p95": 0.0,
+      "p99": 1.0,
+      "worst": 1.0
+    }
+  },
+  "error_codes_vs_33": {
+    "Y": {
+      "mae": 0.4892,
+      "p95": 2.0,
+      "p99": 2.0,
+      "worst": 3.0
+    },
+    "Cb": {
+      "mae": 0.0495,
+      "p95": 0.0,
+      "p99": 1.0,
+      "worst": 1.0
+    },
+    "Cr": {
+      "mae": 0.1773,
+      "p95": 1.0,
+      "p99": 1.0,
+      "worst": 1.0
+    }
+  },
+  "highest_Y_pq_code_as_neutral_nits": 291.26,
+  "loss_first_frame_after_encoding": {
+    "Y": {
+      "mae": 1.9505,
+      "p95": 10.0,
+      "p99": 17.0,
+      "worst": 45.0
+    },
+    "Cb": {
+      "mae": 1.4032,
+      "p95": 5.0,
+      "p99": 10.0,
+      "worst": 28.0
+    },
+    "Cr": {
+      "mae": 1.2929,
+      "p95": 5.0,
+      "p99": 8.0,
+      "worst": 18.0
+    }
+  }
+}

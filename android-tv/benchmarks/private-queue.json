@@ -1,0 +1,1070 @@
+{
+  "method": "Google TV Streamer. Screen off. A change in the wake time rejects the run. No user interface, AudioTrack, panel, CEC or display cadence measurement. For GPU trials completeFps uses observed sync fences. For HEVC it counts private image deliveries after warm-up, without inferring unavailable fence times. A decoder deadline miss means delivery more than one frame period late. GPU lateness compares the completion fence directly with the requested time. Unpaced tests have no deadline.",
+  "units": "Queue readiness and gaps in milliseconds, packet counts without audio output, TLS throughput in decimal Mbps before protocol overhead. Peak sender rate uses non-overlapping one-second intervals. Thermal status uses Android PowerManager.",
+  "runs": {
+    "gsidlebase": {
+      "seconds": 16,
+      "options": {
+        "path": 0,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 87676,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16335,
+        "consumed": 903,
+        "measured": 855,
+        "unknown": 0,
+        "completeFps": 56.62,
+        "maxGapMs": 33.96,
+        "enqueueP50ms": 9,
+        "enqueueP95ms": 9,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsidle11": {
+      "seconds": 16,
+      "options": {
+        "path": 11,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 88280,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16434,
+        "consumed": 584,
+        "measured": 536,
+        "unknown": 0,
+        "completeFps": 36.36,
+        "maxGapMs": 47.89,
+        "enqueueP50ms": 16,
+        "enqueueP95ms": 16,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsidle12": {
+      "seconds": 16,
+      "options": {
+        "path": 12,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 87912,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16430,
+        "consumed": 401,
+        "measured": 353,
+        "unknown": 0,
+        "completeFps": 24.93,
+        "maxGapMs": 94.09,
+        "enqueueP50ms": 28,
+        "enqueueP95ms": 29,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsidle29": {
+      "seconds": 16,
+      "options": {
+        "path": 29,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 85692,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16459,
+        "consumed": 310,
+        "measured": 262,
+        "unknown": 0,
+        "completeFps": 19.2,
+        "maxGapMs": 73.9,
+        "enqueueP50ms": 40,
+        "enqueueP95ms": 40,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsidle30": {
+      "seconds": 16,
+      "options": {
+        "path": 30,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 85968,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16476,
+        "consumed": 250,
+        "measured": 202,
+        "unknown": 0,
+        "completeFps": 15.43,
+        "maxGapMs": 101.82,
+        "enqueueP50ms": 50,
+        "enqueueP95ms": 50,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsidle31": {
+      "seconds": 16,
+      "options": {
+        "path": 31,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 88180,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16455,
+        "consumed": 293,
+        "measured": 245,
+        "unknown": 0,
+        "completeFps": 18.11,
+        "maxGapMs": 81.94,
+        "enqueueP50ms": 41,
+        "enqueueP95ms": 42,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsidle32": {
+      "seconds": 16,
+      "options": {
+        "path": 32,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 85616,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16500,
+        "consumed": 295,
+        "measured": 247,
+        "unknown": 0,
+        "completeFps": 18.2,
+        "maxGapMs": 84.15,
+        "enqueueP50ms": 41,
+        "enqueueP95ms": 42,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsdarkpq": {
+      "seconds": 12,
+      "options": {
+        "path": 11,
+        "hdr": 1,
+        "pace": 0,
+        "checkpq": 1
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 90144,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 35,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 12913,
+        "consumed": 397,
+        "measured": 349,
+        "unknown": 0,
+        "completeFps": 33.02,
+        "maxGapMs": 42.88,
+        "enqueueP50ms": 20,
+        "enqueueP95ms": 20,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 10,
+      "sourceMismatch": 0,
+      "pq": {
+        "values": 14739,
+        "levels": 616,
+        "meanCodeError": 0.3,
+        "maxCodeError": 1
+      }
+    },
+    "gsdarkpace": {
+      "seconds": 18,
+      "options": {
+        "path": 12,
+        "pace": 1
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 87172,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 18423,
+        "consumed": 429,
+        "measured": 381,
+        "unknown": 0,
+        "completeFps": 23.8,
+        "maxGapMs": 71.62,
+        "enqueueP50ms": 28,
+        "enqueueP95ms": 28,
+        "missedDeadline": 209,
+        "spareP05ms": -84,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsdarkhdr2": {
+      "seconds": 12,
+      "options": {
+        "clip": 5
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 80396,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 298188800,
+        "readyMs": 364
+      },
+      "stats": {
+        "elapsedMs": 11971,
+        "consumed": 288,
+        "measured": 240,
+        "completeFps": 23.97,
+        "maxGapMs": 46.1,
+        "missedDeadline": 0,
+        "maxDelayUs": 6454,
+        "ptsMismatch": 0,
+        "aacPackets": 0,
+        "noFence": 288,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 6,
+        "transfer": 6,
+        "range": 2,
+        "staticInfo": true
+      }
+    },
+    "gswifi01": {
+      "seconds": 24,
+      "options": {
+        "lan": 1
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 73472,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 298188800,
+        "readyMs": 1497
+      },
+      "stats": {
+        "elapsedMs": 23959,
+        "consumed": 576,
+        "measured": 528,
+        "completeFps": 24.0,
+        "maxGapMs": 50.03,
+        "missedDeadline": 0,
+        "maxDelayUs": 10433,
+        "ptsMismatch": 0,
+        "aacPackets": 1125,
+        "noFence": 576,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 6,
+        "transfer": 6,
+        "range": 2,
+        "staticInfo": true
+      },
+      "link": {
+        "tls": "TLSv1.3",
+        "transport": "ethernet",
+        "route": "direct"
+      },
+      "relay": {
+        "received": 576,
+        "consumed": 576,
+        "AAC": 1125,
+        "fed": 1125,
+        "videoBytes": 21255290,
+        "low": 0,
+        "dry": 0
+      },
+      "sender": {
+        "protocol": "TLSv1.3",
+        "frames": 576,
+        "requested_mbps": 24,
+        "seconds": 24,
+        "sent_seconds": 21.725,
+        "bytes": 21747768,
+        "mean_mbps": 7.249,
+        "peak_send_mbps_1s": 13.81,
+        "gpu_ms": 1.3154,
+        "mode": "light"
+      }
+    },
+    "gswifiquality": {
+      "seconds": 440,
+      "options": {
+        "lan": 1
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 90180,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 298188800,
+        "readyMs": 1387
+      },
+      "stats": {
+        "elapsedMs": 439959,
+        "consumed": 10560,
+        "measured": 10512,
+        "completeFps": 24.0,
+        "maxGapMs": 52.55,
+        "missedDeadline": 0,
+        "maxDelayUs": 13714,
+        "ptsMismatch": 0,
+        "aacPackets": 20625,
+        "noFence": 10560,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 6,
+        "transfer": 6,
+        "range": 2,
+        "staticInfo": true
+      },
+      "link": {
+        "tls": "TLSv1.3",
+        "transport": "ethernet",
+        "route": "direct"
+      },
+      "relay": {
+        "received": 10560,
+        "consumed": 10560,
+        "AAC": 20625,
+        "fed": 20625,
+        "videoBytes": 319146646,
+        "low": 0,
+        "dry": 0
+      },
+      "sender": {
+        "protocol": "TLSv1.3",
+        "frames": 10560,
+        "requested_mbps": 40,
+        "seconds": 440,
+        "sent_seconds": 437.655,
+        "bytes": 328277813,
+        "mean_mbps": 5.969,
+        "peak_send_mbps_1s": 20.555,
+        "gpu_ms": 1.3558,
+        "mode": "light"
+      }
+    },
+    "gshdrdarklong": {
+      "seconds": 3660,
+      "options": {
+        "clip": 5
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 83164,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 298188800,
+        "readyMs": 345
+      },
+      "stats": {
+        "elapsedMs": 3659949,
+        "consumed": 87752,
+        "measured": 87704,
+        "completeFps": 23.98,
+        "maxGapMs": 65.18,
+        "missedDeadline": 0,
+        "maxDelayUs": 25659,
+        "ptsMismatch": 0,
+        "aacPackets": 0,
+        "noFence": 87752,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 6,
+        "transfer": 6,
+        "range": 2,
+        "staticInfo": true
+      }
+    },
+    "gsassisttrial": {
+      "seconds": 32,
+      "options": {
+        "lan": 1
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 83352,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 298188800,
+        "readyMs": 1343
+      },
+      "stats": {
+        "elapsedMs": 31960,
+        "consumed": 768,
+        "measured": 720,
+        "completeFps": 24.0,
+        "maxGapMs": 43.98,
+        "missedDeadline": 0,
+        "maxDelayUs": 4422,
+        "ptsMismatch": 0,
+        "aacPackets": 1500,
+        "noFence": 768,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 6,
+        "transfer": 6,
+        "range": 2,
+        "staticInfo": true
+      },
+      "link": {
+        "tls": "TLSv1.3",
+        "transport": "ethernet",
+        "route": "direct"
+      },
+      "relay": {
+        "received": 768,
+        "consumed": 768,
+        "AAC": 1500,
+        "fed": 1500,
+        "videoBytes": 37192844,
+        "low": 0,
+        "dry": 0
+      },
+      "sender": {
+        "mode": "quality",
+        "protocol": "TLSv1.3",
+        "frames": 768,
+        "requested_mbps": 40,
+        "seconds": 32,
+        "sent_seconds": 29.627,
+        "bytes": 37849970,
+        "mean_mbps": 9.462,
+        "peak_send_mbps_1s": 15.479,
+        "gpu_ms": 7.9966
+      }
+    },
+    "gsassistlong": {
+      "seconds": 3660,
+      "options": {
+        "lan": 1
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 109176,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 298188800,
+        "readyMs": 1552
+      },
+      "stats": {
+        "elapsedMs": 3659959,
+        "consumed": 87840,
+        "measured": 87792,
+        "completeFps": 24.0,
+        "maxGapMs": 79.25,
+        "missedDeadline": 0,
+        "maxDelayUs": 38993,
+        "ptsMismatch": 0,
+        "aacPackets": 171562,
+        "noFence": 87840,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 6,
+        "transfer": 6,
+        "range": 2,
+        "staticInfo": true
+      },
+      "link": {
+        "tls": "TLSv1.3",
+        "transport": "ethernet",
+        "route": "direct"
+      },
+      "relay": {
+        "received": 87840,
+        "consumed": 87840,
+        "AAC": 171562,
+        "fed": 171562,
+        "videoBytes": 2360823345,
+        "low": 0,
+        "dry": 0
+      },
+      "sender": {
+        "mode": "quality",
+        "protocol": "TLSv1.3",
+        "frames": 87840,
+        "requested_mbps": 40,
+        "seconds": 3660,
+        "sent_seconds": 3657.609,
+        "bytes": 2436771526,
+        "mean_mbps": 5.326,
+        "peak_send_mbps_1s": 20.045,
+        "gpu_ms": 8.4574
+      }
+    },
+    "gsassistsdr": {
+      "seconds": 48,
+      "options": {
+        "lan": 1,
+        "clip": 4
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 93524,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 260,
+        "readyMs": 1371
+      },
+      "stats": {
+        "elapsedMs": 47960,
+        "consumed": 1152,
+        "measured": 1104,
+        "completeFps": 24.0,
+        "maxGapMs": 43.66,
+        "missedDeadline": 0,
+        "maxDelayUs": 3478,
+        "ptsMismatch": 0,
+        "aacPackets": 2250,
+        "noFence": 1152,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 1,
+        "transfer": 3,
+        "range": 2,
+        "staticInfo": true,
+        "descriptorSize": 25,
+        "nonzeroBytes": 0
+      },
+      "link": {
+        "tls": "TLSv1.3",
+        "transport": "ethernet",
+        "route": "direct"
+      },
+      "relay": {
+        "received": 1152,
+        "consumed": 1152,
+        "AAC": 2250,
+        "fed": 2250,
+        "videoBytes": 119268283,
+        "low": 0,
+        "dry": 0
+      },
+      "sender": {
+        "mode": "sdr-quality",
+        "protocol": "TLSv1.3",
+        "frames": 1152,
+        "clock_den": 1000,
+        "requested_mbps": 40,
+        "seconds": 48,
+        "sent_seconds": 45.627,
+        "bytes": 120255258,
+        "mean_mbps": 20.043,
+        "peak_send_mbps_1s": 57.788,
+        "gpu_ms": 7.1107
+      }
+    },
+    "gsassistfilm": {
+      "seconds": 90,
+      "options": {
+        "lan": 1,
+        "clip": 9
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 96552,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 260,
+        "readyMs": 2063
+      },
+      "stats": {
+        "elapsedMs": 89966,
+        "consumed": 2158,
+        "measured": 2110,
+        "completeFps": 23.98,
+        "maxGapMs": 45.95,
+        "missedDeadline": 0,
+        "maxDelayUs": 5198,
+        "ptsMismatch": 0,
+        "aacPackets": 4219,
+        "noFence": 2158,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 1,
+        "transfer": 3,
+        "range": 2,
+        "staticInfo": true
+      },
+      "link": {
+        "tls": "TLSv1.3",
+        "transport": "ethernet",
+        "route": "direct"
+      },
+      "relay": {
+        "received": 2158,
+        "consumed": 2158,
+        "AAC": 4219,
+        "fed": 4219,
+        "videoBytes": 243480285,
+        "low": 0,
+        "dry": 0
+      },
+      "sender": {
+        "mode": "sdr-quality",
+        "protocol": "TLSv1.3",
+        "frames": 2158,
+        "clock_den": 1001,
+        "requested_mbps": 40,
+        "seconds": 90,
+        "sent_seconds": 88.915,
+        "bytes": 245152115,
+        "mean_mbps": 21.791,
+        "peak_send_mbps_1s": 56.491,
+        "gpu_ms": 7.1323
+      }
+    },
+    "gspqfilm": {
+      "seconds": 48,
+      "options": {
+        "lan": 1,
+        "clip": 9
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 85668,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 298188800,
+        "readyMs": 1309
+      },
+      "stats": {
+        "elapsedMs": 47966,
+        "consumed": 1151,
+        "measured": 1103,
+        "completeFps": 23.98,
+        "maxGapMs": 45.57,
+        "missedDeadline": 0,
+        "maxDelayUs": 5321,
+        "ptsMismatch": 0,
+        "aacPackets": 2250,
+        "noFence": 1151,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 6,
+        "transfer": 6,
+        "range": 2,
+        "staticInfo": true,
+        "descriptorSize": 25,
+        "nonzeroBytes": 21
+      },
+      "link": {
+        "tls": "TLSv1.3",
+        "transport": "ethernet",
+        "route": "direct"
+      },
+      "relay": {
+        "received": 1151,
+        "consumed": 1151,
+        "AAC": 2250,
+        "fed": 2250,
+        "videoBytes": 45982745,
+        "low": 0,
+        "dry": 0
+      },
+      "sender": {
+        "mode": "quality",
+        "protocol": "TLSv1.3",
+        "frames": 1151,
+        "clock_den": 1001,
+        "requested_mbps": 40,
+        "seconds": 48,
+        "sent_seconds": 45.609,
+        "bytes": 46873892,
+        "mean_mbps": 7.812,
+        "peak_send_mbps_1s": 18.702,
+        "gpu_ms": 7.9917
+      }
+    },
+    "gssdrcheck": {
+      "seconds": 48,
+      "options": {
+        "lan": 1,
+        "clip": 9
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 92852,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 34,
+        "interactive": false,
+        "dataSpace": 260,
+        "readyMs": 1347
+      },
+      "stats": {
+        "elapsedMs": 47966,
+        "consumed": 1151,
+        "measured": 1103,
+        "completeFps": 23.98,
+        "maxGapMs": 45.56,
+        "missedDeadline": 0,
+        "maxDelayUs": 5914,
+        "ptsMismatch": 0,
+        "aacPackets": 2250,
+        "noFence": 1151,
+        "dataSpaceChanges": 0,
+        "interactive": false
+      },
+      "decoder": {
+        "paddedWidth": 4096,
+        "paddedHeight": 2176,
+        "codec": "c2.mtk.hevc.decoder",
+        "width": 3840,
+        "height": 2160,
+        "primaries": 1,
+        "transfer": 3,
+        "range": 2,
+        "staticInfo": true,
+        "descriptorSize": 25,
+        "nonzeroBytes": 0
+      },
+      "link": {
+        "tls": "TLSv1.3",
+        "transport": "ethernet",
+        "route": "direct"
+      },
+      "relay": {
+        "received": 1151,
+        "consumed": 1151,
+        "AAC": 2250,
+        "fed": 2250,
+        "videoBytes": 133285422,
+        "low": 0,
+        "dry": 0
+      },
+      "sender": {
+        "mode": "sdr-quality",
+        "protocol": "TLSv1.3",
+        "frames": 1151,
+        "clock_den": 1001,
+        "requested_mbps": 40,
+        "seconds": 48,
+        "sent_seconds": 46.102,
+        "bytes": 134176568,
+        "mean_mbps": 22.363,
+        "peak_send_mbps_1s": 54.392,
+        "gpu_ms": 7.1104
+      }
+    },
+    "gsqdr2": {
+      "seconds": 16,
+      "options": {
+        "path": 29,
+        "depth": 2,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 81972,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "depth": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16496,
+        "consumed": 301,
+        "measured": 253,
+        "unknown": 0,
+        "completeFps": 18.62,
+        "maxGapMs": 77.43,
+        "enqueueP50ms": 40,
+        "enqueueP95ms": 40,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsqdr3": {
+      "seconds": 16,
+      "options": {
+        "path": 29,
+        "depth": 3,
+        "pace": 0
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 80388,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "depth": 3,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 16469,
+        "consumed": 300,
+        "measured": 252,
+        "unknown": 0,
+        "completeFps": 18.49,
+        "maxGapMs": 77.57,
+        "enqueueP50ms": 40,
+        "enqueueP95ms": 40,
+        "missedDeadline": 0,
+        "spareP05ms": 0,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    },
+    "gsqprec": {
+      "seconds": 25,
+      "options": {
+        "path": 11,
+        "depth": 2,
+        "pace": 1,
+        "hdr": 1,
+        "ahead": 96
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 81280,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 35,
+        "depth": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 25537,
+        "consumed": 601,
+        "measured": 553,
+        "unknown": 0,
+        "completeFps": 24.0,
+        "maxGapMs": 53.88,
+        "enqueueP50ms": 9,
+        "enqueueP95ms": 9,
+        "missedDeadline": 0,
+        "spareP05ms": 87,
+        "interactive": false
+      },
+      "bits": 10,
+      "sourceMismatch": 0
+    },
+    "gsqptr": {
+      "seconds": 25,
+      "options": {
+        "path": 12,
+        "depth": 2,
+        "pace": 1,
+        "ahead": 105
+      },
+      "asleep_unchanged": true,
+      "peakThermalStatus": 0,
+      "rssMaxKiB": 81740,
+      "queue": {
+        "width": 3840,
+        "height": 2160,
+        "format": 2,
+        "depth": 2,
+        "interactive": false
+      },
+      "stats": {
+        "elapsedMs": 25449,
+        "consumed": 590,
+        "measured": 542,
+        "unknown": 0,
+        "completeFps": 23.54,
+        "maxGapMs": 69.63,
+        "enqueueP50ms": 28,
+        "enqueueP95ms": 28,
+        "missedDeadline": 424,
+        "spareP05ms": -388,
+        "interactive": false
+      },
+      "bits": 8,
+      "sourceMismatch": 0
+    }
+  }
+}

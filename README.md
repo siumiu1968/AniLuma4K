@@ -1,6 +1,6 @@
 # AniLuma4K
 
-**Real-time anime upscaling and adaptive HDR for browser video.** [繁體中文](README.zh-Hant.md) · [Download the player](https://github.com/siumiu1968/AniLuma4K/releases/latest) · [M5 Max measurements](benchmarks/README.md)
+**Real-time anime upscaling and adaptive HDR for browser video.** [繁體中文](README.zh-Hant.md) · [Download the player](https://github.com/siumiu1968/AniLuma4K/releases/latest) · [M5 Max measurements](benchmarks/README.md) · [Android TV experiments](android-tv/)
 
 AniLuma4K combines [Anime4K](https://github.com/bloc97/Anime4K) restoration and upscaling with the adaptive color model from [HDRTVNet++](https://github.com/xiaom233/HDRTVNet-plus). It runs locally on a video element using WebGPU and a small background worker. You can use upscaling and SDR-to-HDR conversion together or switch either one off.
 

@@ -1,0 +1,2401 @@
+{
+  "device": "Android TV",
+  "units": "duration measured after prefill, first 2s excluded from steady fps, timestamps include startup, AV = video PTS minus AudioTrack time. Thermal sensor sampled at intervals. No panel or speaker measurement.",
+  "inputs": {
+    "hdrlong": "Apple Main10 clip, 2360 frames, 23.976 Hz. The sideband signal label does not establish dynamic metadata rendering by the panel.",
+    "srstable": "10752 AVC frames at 24 Hz: 32 s of Big Buck Bunny and 416 s of Spring. Repeat the clip with a stereo AAC track at zero volume.",
+    "firstlong": "Earlier SDR run before buffer changes. Interrupted by activity pause.",
+    "autopq/autohlg": "Synthetic transfer-function controls without program audio.",
+    "mjpq/mjhlg": "Negative controls with HDR labels on MJPEG."
+  },
+  "video_layer_columns": {
+    "post_info": [
+      "width",
+      "height",
+      "milli_fps",
+      "decoder_signal",
+      "transfer"
+    ],
+    "vsc": [
+      "in_width",
+      "in_height",
+      "out_width",
+      "out_height",
+      "vendor_hdr_code"
+    ]
+  },
+  "playback": {
+    "autopq": {
+      "mode": "smart",
+      "parameters": {
+        "hdr": 1,
+        "peek": 0,
+        "start": 2,
+        "tunnel": 1
+      },
+      "target_s": 16,
+      "actual_s": 16.001,
+      "outcome": "complete",
+      "route": {
+        "route": "HDR10",
+        "input": "video/hevc",
+        "w": 3840,
+        "h": 2160,
+        "rate": 24.0,
+        "frames": 96,
+        "profile": 4096,
+        "color": 6,
+        "transfer": 6,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.hevc.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 16001,
+        "in": 393,
+        "buffers": 0,
+        "rendered": 378,
+        "displayedFPS": 24.286,
+        "framePTS": 16708333,
+        "audio": 763450
+      },
+      "steady_after_two_seconds": {
+        "steady": 325,
+        "fps": 24.0,
+        "gaps": 0,
+        "maxGapMs": 42.4,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 54.21,
+        "stallCount": 0,
+        "sameOrEarlier": 1,
+        "queued": 15
+      },
+      "video_loops": 0,
+      "audio_loops": 0,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": null,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 103.7,
+        "min": 103.7,
+        "median": 104.1,
+        "max": 104.5,
+        "last": 104.5
+      },
+      "native_MiB": {
+        "first": 12.6,
+        "min": 12.6,
+        "median": 12.6,
+        "max": 12.6,
+        "last": 12.6
+      },
+      "available_MiB": {
+        "first": 449,
+        "min": 449,
+        "median": 472.5,
+        "max": 496,
+        "last": 496
+      },
+      "temperature_C": {},
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "1/HDR10",
+            "16"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "1"
+          ]
+        ],
+        "sideband_samples_4k": 0,
+        "sample_count": 0,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 27,
+        "p05_p50_p95": [
+          -52,
+          -51,
+          -51
+        ],
+        "first_window": -51.07,
+        "last_window": -51.125,
+        "delta": -0.055,
+        "linear_fit_ppm": -15.249,
+        "block_ms": {
+          "first": -51.0,
+          "min": -51.25,
+          "median": -51.07,
+          "max": -51.0,
+          "last": -51.25
+        },
+        "callback_latency_median": 10
+      }
+    },
+    "autohlg": {
+      "mode": "smart",
+      "parameters": {
+        "hdr": 2,
+        "peek": 0,
+        "start": 2,
+        "tunnel": 1
+      },
+      "target_s": 14,
+      "actual_s": 14.001,
+      "outcome": "complete",
+      "route": {
+        "route": "HLG",
+        "input": "video/hevc",
+        "w": 3840,
+        "h": 2160,
+        "rate": 24.0,
+        "frames": 96,
+        "profile": 2,
+        "color": 6,
+        "transfer": 7,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.hevc.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 14001,
+        "in": 345,
+        "buffers": 0,
+        "rendered": 331,
+        "displayedFPS": 24.34,
+        "framePTS": 14750000,
+        "audio": 672293
+      },
+      "steady_after_two_seconds": {
+        "steady": 278,
+        "fps": 24.0,
+        "gaps": 0,
+        "maxGapMs": 42.41,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 75.36,
+        "stallCount": 0,
+        "sameOrEarlier": 2,
+        "queued": 14
+      },
+      "video_loops": 0,
+      "audio_loops": 0,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": null,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 107.9,
+        "min": 107.9,
+        "median": 108.35,
+        "max": 108.8,
+        "last": 108.8
+      },
+      "native_MiB": {
+        "first": 12.6,
+        "min": 12.6,
+        "median": 12.6,
+        "max": 12.6,
+        "last": 12.6
+      },
+      "available_MiB": {
+        "first": 475,
+        "min": 456,
+        "median": 465.5,
+        "max": 475,
+        "last": 456
+      },
+      "temperature_C": {},
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "3/HLG",
+            "18"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "3"
+          ]
+        ],
+        "sideband_samples_4k": 0,
+        "sample_count": 0,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 24,
+        "p05_p50_p95": [
+          -43,
+          -43,
+          -43
+        ],
+        "first_window": -43.0,
+        "last_window": -43.0,
+        "delta": 0.0,
+        "linear_fit_ppm": 0.0,
+        "block_ms": {
+          "first": -43.0,
+          "min": -43.0,
+          "median": -43.0,
+          "max": -43.0,
+          "last": -43.0
+        },
+        "callback_latency_median": 6
+      }
+    },
+    "mjpq": {
+      "mode": "motion",
+      "parameters": {
+        "hdr": 1,
+        "tunnel": 1
+      },
+      "target_s": 12,
+      "actual_s": 12.0,
+      "outcome": "complete",
+      "route": {},
+      "trigger": [],
+      "total": {
+        "ms": 12000,
+        "in": 297,
+        "buffers": 0,
+        "rendered": 282,
+        "displayedFPS": 24.257,
+        "framePTS": 12708333,
+        "audio": 570240
+      },
+      "steady_after_two_seconds": {
+        "steady": 231,
+        "fps": 24.0,
+        "gaps": 0,
+        "maxGapMs": 41.73,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 84.2,
+        "stallCount": 1,
+        "sameOrEarlier": 2,
+        "queued": 15
+      },
+      "video_loops": 0,
+      "audio_loops": 0,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": null,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 109.3,
+        "min": 109.3,
+        "median": 109.8,
+        "max": 110.3,
+        "last": 110.3
+      },
+      "native_MiB": {
+        "first": 12.5,
+        "min": 12.5,
+        "median": 12.5,
+        "max": 12.5,
+        "last": 12.5
+      },
+      "available_MiB": {
+        "first": 504,
+        "min": 499,
+        "median": 501.5,
+        "max": 504,
+        "last": 499
+      },
+      "temperature_C": {},
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "0/SDR",
+            "0"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "0"
+          ]
+        ],
+        "sideband_samples_4k": 0,
+        "sample_count": 0,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 20,
+        "p05_p50_p95": [
+          -42,
+          -42,
+          -42
+        ],
+        "callback_latency_median": 15
+      }
+    },
+    "mjhlg": {
+      "mode": "motion",
+      "parameters": {
+        "hdr": 2,
+        "tunnel": 1
+      },
+      "target_s": 12,
+      "actual_s": 12.001,
+      "outcome": "complete",
+      "route": {},
+      "trigger": [],
+      "total": {
+        "ms": 12001,
+        "in": 297,
+        "buffers": 0,
+        "rendered": 282,
+        "displayedFPS": 24.197,
+        "framePTS": 12708333,
+        "audio": 570670
+      },
+      "steady_after_two_seconds": {
+        "steady": 231,
+        "fps": 24.0,
+        "gaps": 0,
+        "maxGapMs": 42.41,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 104.81,
+        "stallCount": 1,
+        "sameOrEarlier": 0,
+        "queued": 15
+      },
+      "video_loops": 0,
+      "audio_loops": 0,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": null,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 109.7,
+        "min": 109.7,
+        "median": 110.25,
+        "max": 110.8,
+        "last": 110.8
+      },
+      "native_MiB": {
+        "first": 12.5,
+        "min": 12.5,
+        "median": 12.5,
+        "max": 12.5,
+        "last": 12.5
+      },
+      "available_MiB": {
+        "first": 495,
+        "min": 495,
+        "median": 509.0,
+        "max": 523,
+        "last": 523
+      },
+      "temperature_C": {},
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "0/SDR",
+            "0"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "0"
+          ]
+        ],
+        "sideband_samples_4k": 0,
+        "sample_count": 0,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 20,
+        "p05_p50_p95": [
+          -60,
+          -60,
+          -60
+        ],
+        "callback_latency_median": 15
+      }
+    },
+    "firstlong": {
+      "mode": "smart",
+      "parameters": {
+        "clip": 4,
+        "gpu": 1,
+        "aan": 1,
+        "external": 1,
+        "depth": 3,
+        "workers": 2,
+        "direct": 1,
+        "av": 1,
+        "threads": 2,
+        "gain": 0,
+        "q": 90,
+        "sw": 1,
+        "split": 4,
+        "qa": 0,
+        "model": 9,
+        "hybrid": 1,
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "async": 1,
+        "pre": 28,
+        "lead": 400,
+        "pcmms": 250,
+        "audioPriority": 0
+      },
+      "target_s": 3680,
+      "actual_s": 3332.214,
+      "outcome": "incomplete",
+      "route": {
+        "route": "SUPER_RESOLUTION",
+        "input": "video/avc",
+        "w": 1920,
+        "h": 1080,
+        "rate": 24.0,
+        "frames": 10752,
+        "profile": 8,
+        "color": 1,
+        "transfer": 3,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.mjpeg.decoder"
+      },
+      "trigger": [
+        "exit cause=activity_paused"
+      ],
+      "total": {
+        "ms": 3332214,
+        "in": 79983,
+        "buffers": 0,
+        "rendered": 79957,
+        "displayedFPS": 24.001,
+        "framePTS": 3332500000,
+        "audio": 159930762
+      },
+      "steady_after_two_seconds": {
+        "steady": 79905,
+        "fps": 24.0,
+        "gaps": 1,
+        "maxGapMs": 124.92,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 124.92,
+        "stallCount": 1,
+        "sameOrEarlier": 1,
+        "queued": 26
+      },
+      "video_loops": 7,
+      "audio_loops": 7,
+      "audio_track_underflows": 13,
+      "max_positive_write_gap_us": null,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 233.3,
+        "min": 149.4,
+        "median": 197.3,
+        "max": 233.3,
+        "last": 194.4
+      },
+      "native_MiB": {
+        "first": 62.4,
+        "min": 62.4,
+        "median": 63.7,
+        "max": 63.8,
+        "last": 63.6
+      },
+      "available_MiB": {
+        "first": 242,
+        "min": 242,
+        "median": 386.5,
+        "max": 449,
+        "last": 418
+      },
+      "temperature_C": {
+        "first": 61.0,
+        "min": 60.0,
+        "median": 64.0,
+        "max": 66.0,
+        "last": 64.0
+      },
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "0/SDR",
+            "0"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "0"
+          ]
+        ],
+        "sideband_samples_4k": 109,
+        "sample_count": 109,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 6659,
+        "p05_p50_p95": [
+          -168,
+          -91,
+          -76
+        ],
+        "first_window": -75.025,
+        "last_window": -169.023,
+        "delta": -93.998,
+        "linear_fit_ppm": -22.812,
+        "block_ms": {
+          "first": -75.0,
+          "min": -169.03,
+          "median": -91.0,
+          "max": -75.0,
+          "last": -169.03
+        },
+        "callback_latency_median": 13
+      },
+      "SR": {
+        "producer": {
+          "produced": 80007,
+          "fps": 24.0,
+          "CPU%": 137.74,
+          "encMs": 17.9,
+          "waitMs": 0.02,
+          "avgKB": 554.88,
+          "maxKB": 1640
+        },
+        "gpu": {
+          "source": 80013,
+          "AVC": 1.96,
+          "submit": 0.25,
+          "map": 7.0
+        },
+        "queue": {
+          "ready": 24,
+          "low": 5,
+          "empty": 0
+        },
+        "prebuffer": {
+          "buffered": 28,
+          "lead": 400,
+          "preloadMs": 1093
+        }
+      }
+    },
+    "hdrlong": {
+      "mode": "smart",
+      "parameters": {
+        "clip": 5,
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "lead": 610,
+        "interval": 120,
+        "caps": 1
+      },
+      "target_s": 3660,
+      "actual_s": 3660.0,
+      "outcome": "complete",
+      "route": {
+        "route": "HDR10",
+        "input": "video/hevc",
+        "w": 3840,
+        "h": 2160,
+        "rate": 23.976023976023978,
+        "frames": 2360,
+        "profile": 4096,
+        "color": 6,
+        "transfer": 6,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.hevc.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 3660000,
+        "in": 87767,
+        "buffers": 0,
+        "rendered": 87744,
+        "displayedFPS": 23.977,
+        "framePTS": 3660614291,
+        "audio": 175677235
+      },
+      "steady_after_two_seconds": {
+        "steady": 87692,
+        "fps": 23.98,
+        "gaps": 0,
+        "maxGapMs": 42.55,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 60.63,
+        "stallCount": 0,
+        "sameOrEarlier": 1,
+        "queued": 23
+      },
+      "video_loops": 37,
+      "audio_loops": 37,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": 265595,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 102.1,
+        "min": 101.6,
+        "median": 103.45,
+        "max": 109.5,
+        "last": 103.4
+      },
+      "native_MiB": {
+        "first": 18.7,
+        "min": 18.6,
+        "median": 18.6,
+        "max": 18.7,
+        "last": 18.6
+      },
+      "available_MiB": {
+        "first": 294,
+        "min": 294,
+        "median": 514.5,
+        "max": 570,
+        "last": 486
+      },
+      "temperature_C": {
+        "first": 58.0,
+        "min": 57.0,
+        "median": 58.0,
+        "max": 59.0,
+        "last": 58.0
+      },
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "23976",
+            "4/HDR10+",
+            "16"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "4"
+          ]
+        ],
+        "sideband_samples_4k": 120,
+        "sample_count": 120,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 731,
+        "p05_p50_p95": [
+          -119,
+          -102,
+          -84
+        ],
+        "first_window": -82.25,
+        "last_window": -120.752,
+        "delta": -38.502,
+        "linear_fit_ppm": -10.638,
+        "block_ms": {
+          "first": -82.33,
+          "min": -121.0,
+          "median": -101.83500000000001,
+          "max": -82.0,
+          "last": -121.0
+        },
+        "callback_latency_median": 7
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 10010000,
+          "min": 10010000,
+          "median": 1834332500.0,
+          "max": 3653649999,
+          "last": 3653649999
+        },
+        "videoRelativeUs": {
+          "first": -5,
+          "min": -9707,
+          "median": -4898.5,
+          "max": -5,
+          "last": -9707
+        },
+        "audioRelativeUs": {
+          "first": -463,
+          "min": -463,
+          "median": 14228.5,
+          "max": 28561,
+          "last": 28561
+        }
+      }
+    },
+    "hdrclock": {
+      "mode": "smart",
+      "parameters": {
+        "clip": 5,
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "lead": 610,
+        "interval": 24,
+        "align": 1,
+        "caps": 1
+      },
+      "target_s": 680,
+      "actual_s": 680.0,
+      "outcome": "complete",
+      "route": {
+        "route": "HDR10",
+        "input": "video/hevc",
+        "w": 3840,
+        "h": 2160,
+        "rate": 23.976023976023978,
+        "frames": 2360,
+        "profile": 4096,
+        "color": 6,
+        "transfer": 6,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.hevc.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 680000,
+        "in": 16319,
+        "buffers": 0,
+        "rendered": 16296,
+        "displayedFPS": 23.981,
+        "framePTS": 680637291,
+        "audio": 32631961
+      },
+      "steady_after_two_seconds": {
+        "steady": 16244,
+        "fps": 23.98,
+        "gaps": 0,
+        "maxGapMs": 42.52,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 66.74,
+        "stallCount": 0,
+        "sameOrEarlier": 1,
+        "queued": 23
+      },
+      "video_loops": 6,
+      "audio_loops": 6,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": 265438,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 109.2,
+        "min": 109.2,
+        "median": 116.3,
+        "max": 118.3,
+        "last": 116.5
+      },
+      "native_MiB": {
+        "first": 18.8,
+        "min": 18.6,
+        "median": 18.7,
+        "max": 18.8,
+        "last": 18.6
+      },
+      "available_MiB": {
+        "first": 435,
+        "min": 430,
+        "median": 442,
+        "max": 453,
+        "last": 443
+      },
+      "temperature_C": {
+        "first": 60.0,
+        "min": 58.0,
+        "median": 59.0,
+        "max": 60.0,
+        "last": 58.0
+      },
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "23976",
+            "4/HDR10+",
+            "16"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "4"
+          ]
+        ],
+        "sideband_samples_4k": 22,
+        "sample_count": 22,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 677,
+        "p05_p50_p95": [
+          -90,
+          -87,
+          -84
+        ],
+        "first_window": -83.935,
+        "last_window": -90.468,
+        "delta": -6.532,
+        "linear_fit_ppm": -10.59,
+        "block_ms": {
+          "first": -83.54,
+          "min": -90.8,
+          "median": -87.035,
+          "max": -83.54,
+          "last": -90.8
+        },
+        "callback_latency_median": 16
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 12012000,
+          "min": 12012000,
+          "median": 349849500.0,
+          "max": 676676000,
+          "last": 676676000
+        },
+        "videoRelativeUs": {
+          "first": -75,
+          "min": -1826,
+          "median": -934.0,
+          "max": -75,
+          "last": -1826
+        },
+        "audioRelativeUs": {
+          "first": 81,
+          "min": 79,
+          "median": 2697.0,
+          "max": 5212,
+          "last": 5212
+        }
+      },
+      "pcm_clock_trim": {
+        "last": {
+          "locked": true,
+          "stopped": false,
+          "referenceUs": -84154,
+          "rawUs": -91073,
+          "contentUs": -84427,
+          "applied": 319,
+          "inserted": 319,
+          "removed": 0
+        },
+        "windows": 45,
+        "stopped": false,
+        "measured_video_minus_pcm_clock_us": {
+          "first": -84208,
+          "min": -91073,
+          "median": -87766,
+          "max": -84208,
+          "last": -91073
+        },
+        "estimated_video_minus_audio_media_us": {
+          "first": -84208,
+          "min": -84907,
+          "median": -84464,
+          "max": -84208,
+          "last": -84427
+        },
+        "estimated_offset_from_reference_us": {
+          "first": -54,
+          "min": -753,
+          "median": -310,
+          "max": -54,
+          "last": -273
+        },
+        "p95_absolute_offset_from_reference_us": 514
+      },
+      "device": "Android TV"
+    },
+    "srstable": {
+      "mode": "smart",
+      "parameters": {
+        "clip": 4,
+        "gpu": 1,
+        "aan": 1,
+        "external": 1,
+        "depth": 3,
+        "workers": 2,
+        "direct": 1,
+        "av": 1,
+        "threads": 2,
+        "gain": 0,
+        "q": 90,
+        "sw": 1,
+        "split": 4,
+        "qa": 0,
+        "model": 9,
+        "hybrid": 1,
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "async": 1,
+        "pre": 32,
+        "lead": 400,
+        "packet": 2048,
+        "compact": 1,
+        "interval": 36,
+        "align": 1
+      },
+      "target_s": 3660,
+      "actual_s": 3660.013,
+      "outcome": "complete",
+      "route": {
+        "route": "SUPER_RESOLUTION",
+        "input": "video/avc",
+        "w": 1920,
+        "h": 1080,
+        "rate": 24.0,
+        "frames": 10752,
+        "profile": 8,
+        "color": 1,
+        "transfer": 3,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.mjpeg.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 3660013,
+        "in": 87850,
+        "buffers": 0,
+        "rendered": 87827,
+        "displayedFPS": 24.001,
+        "framePTS": 3660416666,
+        "audio": 175666292
+      },
+      "steady_after_two_seconds": {
+        "steady": 87774,
+        "fps": 24.0,
+        "gaps": 0,
+        "maxGapMs": 42.49,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 77.63,
+        "stallCount": 0,
+        "sameOrEarlier": 2,
+        "queued": 23
+      },
+      "video_loops": 8,
+      "audio_loops": 8,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": 270770,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 234.2,
+        "min": 180.0,
+        "median": 205.10000000000002,
+        "max": 237.3,
+        "last": 194.6
+      },
+      "native_MiB": {
+        "first": 62.4,
+        "min": 62.4,
+        "median": 63.7,
+        "max": 63.9,
+        "last": 63.7
+      },
+      "available_MiB": {
+        "first": 352,
+        "min": 352,
+        "median": 385.5,
+        "max": 440,
+        "last": 387
+      },
+      "temperature_C": {
+        "first": 64.0,
+        "min": 62.0,
+        "median": 64.0,
+        "max": 66.0,
+        "last": 64.0
+      },
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "0/SDR",
+            "0"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "0"
+          ]
+        ],
+        "sideband_samples_4k": 119,
+        "sample_count": 119,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 2439,
+        "p05_p50_p95": [
+          -71,
+          -55,
+          -39
+        ],
+        "first_window": -37.125,
+        "last_window": -72.052,
+        "delta": -34.927,
+        "linear_fit_ppm": -9.742,
+        "block_ms": {
+          "first": -37.0,
+          "min": -72.11,
+          "median": -54.7,
+          "max": -37.0,
+          "last": -72.11
+        },
+        "callback_latency_median": 11
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 12000000,
+          "min": 12000000,
+          "median": 1836000000.0,
+          "max": 3657000000,
+          "last": 3657000000
+        },
+        "videoRelativeUs": {
+          "first": -49,
+          "min": -6522,
+          "median": -3302.5,
+          "max": -49,
+          "last": -6522
+        },
+        "audioRelativeUs": {
+          "first": -20,
+          "min": -20,
+          "median": 14644.0,
+          "max": 29361,
+          "last": 29064
+        }
+      },
+      "pcm_clock_trim": {
+        "last": {
+          "locked": true,
+          "stopped": false,
+          "referenceUs": -37415,
+          "rawUs": -72706,
+          "contentUs": -37560,
+          "applied": 1687,
+          "inserted": 1687,
+          "removed": 0
+        },
+        "windows": 243,
+        "stopped": false,
+        "measured_video_minus_pcm_clock_us": {
+          "first": -37462,
+          "min": -72967,
+          "median": -55272,
+          "max": -37462,
+          "last": -72706
+        },
+        "estimated_video_minus_audio_media_us": {
+          "first": -37462,
+          "min": -38718,
+          "median": -37760,
+          "max": -37428,
+          "last": -37560
+        },
+        "estimated_offset_from_reference_us": {
+          "first": -47,
+          "min": -1303,
+          "median": -345,
+          "max": -13,
+          "last": -145
+        },
+        "p95_absolute_offset_from_reference_us": 727
+      },
+      "SR": {
+        "producer": {
+          "produced": 87882,
+          "fps": 24.0,
+          "CPU%": 136.93,
+          "encMs": 17.69,
+          "waitMs": 0.02,
+          "avgKB": 556.43,
+          "maxKB": 1640,
+          "expanded": 0
+        },
+        "gpu": {
+          "source": 87887,
+          "AVC": 2.0,
+          "submit": 0.25,
+          "map": 6.13
+        },
+        "queue": {
+          "ready": 32,
+          "low": 20,
+          "empty": 0
+        },
+        "prebuffer": {
+          "buffered": 32,
+          "lead": 400,
+          "preloadMs": 1242
+        }
+      }
+    },
+    "fractional": {
+      "mode": "smart",
+      "parameters": {
+        "clip": 9,
+        "gpu": 1,
+        "aan": 1,
+        "external": 1,
+        "depth": 3,
+        "workers": 2,
+        "direct": 1,
+        "av": 1,
+        "threads": 2,
+        "gain": 0,
+        "q": 90,
+        "sw": 1,
+        "split": 4,
+        "qa": 0,
+        "model": 9,
+        "hybrid": 1,
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "async": 1,
+        "pre": 32,
+        "lead": 400,
+        "packet": 2048,
+        "compact": 1,
+        "interval": 36,
+        "checksum": 48,
+        "align": 1
+      },
+      "target_s": 102,
+      "actual_s": 102.007,
+      "outcome": "complete",
+      "route": {
+        "route": "SUPER_RESOLUTION",
+        "input": "video/avc",
+        "w": 1920,
+        "h": 1080,
+        "rate": 23.976023976023978,
+        "frames": 1024,
+        "profile": 8,
+        "color": 1,
+        "transfer": 3,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.mjpeg.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 102007,
+        "in": 2456,
+        "buffers": 0,
+        "rendered": 2436,
+        "displayedFPS": 24.023,
+        "framePTS": 102559791,
+        "audio": 4880613
+      },
+      "steady_after_two_seconds": {
+        "steady": 2383,
+        "fps": 23.98,
+        "gaps": 0,
+        "maxGapMs": 42.51,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 76.67,
+        "stallCount": 0,
+        "sameOrEarlier": 4,
+        "queued": 20
+      },
+      "video_loops": 2,
+      "audio_loops": 2,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": 268555,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 233.7,
+        "min": 229.5,
+        "median": 232.1,
+        "max": 233.7,
+        "last": 232.1
+      },
+      "native_MiB": {
+        "first": 61.9,
+        "min": 61.9,
+        "median": 62.7,
+        "max": 62.7,
+        "last": 62.7
+      },
+      "available_MiB": {
+        "first": 408,
+        "min": 368,
+        "median": 378,
+        "max": 408,
+        "last": 368
+      },
+      "temperature_C": {
+        "first": 63.0,
+        "min": 62.0,
+        "median": 63.0,
+        "max": 64.0,
+        "last": 64.0
+      },
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "23976",
+            "0/SDR",
+            "0"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "0"
+          ]
+        ],
+        "sideband_samples_4k": 3,
+        "sample_count": 3,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 67,
+        "p05_p50_p95": [
+          -39,
+          -38,
+          -38
+        ],
+        "first_window": -38.05,
+        "last_window": -38.725,
+        "delta": -0.675,
+        "linear_fit_ppm": -11.617,
+        "block_ms": {
+          "first": -38.0,
+          "min": -39.0,
+          "median": -38.33,
+          "max": -38.0,
+          "last": -39.0
+        },
+        "callback_latency_median": 13
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 1501500,
+          "min": 1501500,
+          "median": 51051000,
+          "max": 99099000,
+          "last": 99099000
+        },
+        "videoRelativeUs": {
+          "first": 9,
+          "min": -246,
+          "median": -147,
+          "max": 9,
+          "last": -231
+        },
+        "audioRelativeUs": {
+          "first": -393,
+          "min": -556,
+          "median": -45,
+          "max": 315,
+          "last": 315
+        }
+      },
+      "pcm_clock_trim": {
+        "last": {
+          "locked": true,
+          "stopped": false,
+          "referenceUs": -38483,
+          "rawUs": -39339,
+          "contentUs": -38860,
+          "applied": 23,
+          "inserted": 24,
+          "removed": 0
+        },
+        "windows": 16,
+        "stopped": false,
+        "measured_video_minus_pcm_clock_us": {
+          "first": -38432,
+          "min": -39339,
+          "median": -38986.5,
+          "max": -38432,
+          "last": -39339
+        },
+        "estimated_video_minus_audio_media_us": {
+          "first": -38432,
+          "min": -39111,
+          "median": -38878.5,
+          "max": -38432,
+          "last": -38860
+        },
+        "estimated_offset_from_reference_us": {
+          "first": 51,
+          "min": -628,
+          "median": -395.5,
+          "max": 51,
+          "last": -377
+        },
+        "p95_absolute_offset_from_reference_us": 477
+      },
+      "SR": {
+        "producer": {
+          "produced": 2488,
+          "fps": 24.04,
+          "CPU%": 178.83,
+          "encMs": 30.04,
+          "waitMs": 0.25,
+          "avgKB": 987.62,
+          "maxKB": 1633,
+          "expanded": 0
+        },
+        "gpu": {
+          "source": 2493,
+          "AVC": 2.36,
+          "submit": 0.38,
+          "map": 9.68
+        },
+        "queue": {
+          "ready": 32,
+          "low": 21,
+          "empty": 0
+        },
+        "prebuffer": {
+          "buffered": 32,
+          "lead": 400,
+          "preloadMs": 1257
+        }
+      },
+      "device": "Android TV"
+    },
+    "packetretry": {
+      "mode": "smart",
+      "parameters": {
+        "clip": 9,
+        "gpu": 1,
+        "aan": 1,
+        "external": 1,
+        "depth": 3,
+        "workers": 2,
+        "direct": 1,
+        "av": 1,
+        "threads": 2,
+        "gain": 0,
+        "q": 90,
+        "sw": 1,
+        "split": 4,
+        "qa": 0,
+        "model": 9,
+        "hybrid": 1,
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "async": 1,
+        "pre": 32,
+        "lead": 400,
+        "packet": 768,
+        "compact": 1,
+        "interval": 36,
+        "checksum": 48,
+        "align": 1
+      },
+      "target_s": 92,
+      "actual_s": 92.011,
+      "outcome": "complete",
+      "route": {
+        "route": "SUPER_RESOLUTION",
+        "input": "video/avc",
+        "w": 1920,
+        "h": 1080,
+        "rate": 23.976023976023978,
+        "frames": 1024,
+        "profile": 8,
+        "color": 1,
+        "transfer": 3,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.mjpeg.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 92011,
+        "in": 2214,
+        "buffers": 0,
+        "rendered": 2196,
+        "displayedFPS": 24.022,
+        "framePTS": 92549791,
+        "audio": 4408299
+      },
+      "steady_after_two_seconds": {
+        "steady": 2143,
+        "fps": 23.98,
+        "gaps": 0,
+        "maxGapMs": 42.51,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 70.38,
+        "stallCount": 0,
+        "sameOrEarlier": 2,
+        "queued": 18
+      },
+      "video_loops": 2,
+      "audio_loops": 2,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": 264291,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 233.9,
+        "min": 233.9,
+        "median": 243.6,
+        "max": 250.5,
+        "last": 243.6
+      },
+      "native_MiB": {
+        "first": 61.9,
+        "min": 56.5,
+        "median": 61.9,
+        "max": 62.6,
+        "last": 56.5
+      },
+      "available_MiB": {
+        "first": 378,
+        "min": 357,
+        "median": 358,
+        "max": 378,
+        "last": 357
+      },
+      "temperature_C": {},
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "23976",
+            "0/SDR",
+            "0"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "0"
+          ]
+        ],
+        "sideband_samples_4k": 0,
+        "sample_count": 0,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 60,
+        "p05_p50_p95": [
+          -59,
+          -59,
+          -58
+        ],
+        "first_window": -58.158,
+        "last_window": -58.908,
+        "delta": -0.75,
+        "linear_fit_ppm": -13.969,
+        "block_ms": {
+          "first": -58.0,
+          "min": -59.0,
+          "median": -58.67,
+          "max": -58.0,
+          "last": -59.0
+        },
+        "callback_latency_median": 12
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 1501500,
+          "min": 1501500,
+          "median": 46546500,
+          "max": 88588500,
+          "last": 88588500
+        },
+        "videoRelativeUs": {
+          "first": -9,
+          "min": -706,
+          "median": -145,
+          "max": 19,
+          "last": -230
+        },
+        "audioRelativeUs": {
+          "first": -57,
+          "min": -255,
+          "median": 198,
+          "max": 835,
+          "last": 371
+        }
+      },
+      "pcm_clock_trim": {
+        "last": {
+          "locked": true,
+          "stopped": false,
+          "referenceUs": -58631,
+          "rawUs": -59297,
+          "contentUs": -58880,
+          "applied": 20,
+          "inserted": 20,
+          "removed": 0
+        },
+        "windows": 14,
+        "stopped": false,
+        "measured_video_minus_pcm_clock_us": {
+          "first": -58670,
+          "min": -60237,
+          "median": -59167.0,
+          "max": -58603,
+          "last": -59297
+        },
+        "estimated_video_minus_audio_media_us": {
+          "first": -58670,
+          "min": -60237,
+          "median": -58941.0,
+          "max": -58603,
+          "last": -58880
+        },
+        "estimated_offset_from_reference_us": {
+          "first": -39,
+          "min": -1606,
+          "median": -310.0,
+          "max": 28,
+          "last": -249
+        },
+        "p95_absolute_offset_from_reference_us": 642
+      },
+      "SR": {
+        "producer": {
+          "produced": 2246,
+          "fps": 24.01,
+          "CPU%": 184.36,
+          "encMs": 31.21,
+          "waitMs": 0.18,
+          "avgKB": 1006.97,
+          "maxKB": 1633,
+          "expanded": 37
+        },
+        "gpu": {
+          "source": 2251,
+          "AVC": 2.56,
+          "submit": 0.37,
+          "map": 11.4
+        },
+        "queue": {
+          "ready": 31,
+          "low": 20,
+          "empty": 0
+        },
+        "prebuffer": {
+          "buffered": 32,
+          "lead": 400,
+          "preloadMs": 1271
+        }
+      },
+      "device": "Android TV"
+    },
+    "hdpassthrough": {
+      "mode": "smart",
+      "parameters": {
+        "clip": 7,
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "lead": 610,
+        "interval": 120,
+        "align": 1
+      },
+      "target_s": 24,
+      "actual_s": 24.002,
+      "outcome": "complete",
+      "route": {
+        "route": "HDR10",
+        "input": "video/hevc",
+        "w": 1920,
+        "h": 1080,
+        "rate": 23.976023976023978,
+        "frames": 2360,
+        "profile": 4096,
+        "color": 6,
+        "transfer": 6,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.hevc.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 24002,
+        "in": 591,
+        "buffers": 0,
+        "rendered": 569,
+        "displayedFPS": 24.16,
+        "framePTS": 24690333,
+        "audio": 1146144
+      },
+      "steady_after_two_seconds": {
+        "steady": 516,
+        "fps": 23.98,
+        "gaps": 0,
+        "maxGapMs": 42.3,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 78.24,
+        "stallCount": 0,
+        "sameOrEarlier": 2,
+        "queued": 22
+      },
+      "video_loops": 0,
+      "audio_loops": 0,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": 259773,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 109.4,
+        "min": 109.4,
+        "median": 110.4,
+        "max": 111.4,
+        "last": 111.4
+      },
+      "native_MiB": {
+        "first": 18.7,
+        "min": 18.6,
+        "median": 18.65,
+        "max": 18.7,
+        "last": 18.6
+      },
+      "available_MiB": {
+        "first": 636,
+        "min": 622,
+        "median": 629.0,
+        "max": 636,
+        "last": 622
+      },
+      "temperature_C": {},
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "1920",
+            "1080",
+            "23976",
+            "4/HDR10+",
+            "16"
+          ]
+        ],
+        "vsc": [
+          [
+            "1920",
+            "1080",
+            "3840",
+            "2160",
+            "4"
+          ]
+        ],
+        "sideband_samples_4k": 0,
+        "sample_count": 0,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 5,
+        "p05_p50_p95": [
+          -56,
+          -54,
+          -54
+        ],
+        "first_window": -54.0,
+        "last_window": -55.0,
+        "delta": -1.0,
+        "linear_fit_ppm": -99.962,
+        "block_ms": {
+          "first": -54.0,
+          "min": -56.0,
+          "median": -54.0,
+          "max": -54.0,
+          "last": -56.0
+        },
+        "callback_latency_median": 12
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 0,
+          "min": 0,
+          "median": 10010000,
+          "max": 20020000,
+          "last": 20020000
+        },
+        "videoRelativeUs": {
+          "first": 0,
+          "min": -454,
+          "median": 22,
+          "max": 167,
+          "last": -454
+        },
+        "audioRelativeUs": {
+          "first": 0,
+          "min": 0,
+          "median": 153,
+          "max": 714,
+          "last": 714
+        }
+      },
+      "device": "Android TV"
+    },
+    "producedpq": {
+      "mode": "smart",
+      "parameters": {
+        "clip": 6,
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 0,
+        "lead": 590
+      },
+      "target_s": 16,
+      "actual_s": 16.001,
+      "outcome": "complete",
+      "route": {
+        "route": "HDR10",
+        "input": "video/hevc",
+        "w": 3840,
+        "h": 2160,
+        "rate": 24.0,
+        "frames": 48,
+        "profile": 4096,
+        "color": 6,
+        "transfer": 6,
+        "staticInfo": false,
+        "displayPQ": true,
+        "displayHLG": true,
+        "decoder": "c2.realtek.video.hevc.decoder"
+      },
+      "trigger": [],
+      "total": {
+        "ms": 16001,
+        "in": 399,
+        "buffers": 0,
+        "rendered": 378,
+        "displayedFPS": 24.256,
+        "framePTS": 16708333,
+        "audio": 767536
+      },
+      "steady_after_two_seconds": {
+        "steady": 326,
+        "fps": 24.0,
+        "gaps": 0,
+        "maxGapMs": 41.97,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 58.45,
+        "stallCount": 0,
+        "sameOrEarlier": 2,
+        "queued": 21
+      },
+      "video_loops": 0,
+      "audio_loops": 0,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": null,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 105.8,
+        "min": 105.8,
+        "median": 106.35,
+        "max": 106.9,
+        "last": 106.9
+      },
+      "native_MiB": {
+        "first": 12.5,
+        "min": 12.5,
+        "median": 12.5,
+        "max": 12.5,
+        "last": 12.5
+      },
+      "available_MiB": {
+        "first": 500,
+        "min": 490,
+        "median": 495.0,
+        "max": 500,
+        "last": 490
+      },
+      "temperature_C": {},
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "1/HDR10",
+            "16"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "1"
+          ]
+        ],
+        "sideband_samples_4k": 0,
+        "sample_count": 0,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 28,
+        "p05_p50_p95": [
+          -70,
+          -70,
+          -70
+        ],
+        "first_window": -70.0,
+        "last_window": -70.0,
+        "delta": 0.0,
+        "linear_fit_ppm": 0.0,
+        "block_ms": {
+          "first": -70.0,
+          "min": -70.0,
+          "median": -70.0,
+          "max": -70.0,
+          "last": -70.0
+        },
+        "callback_latency_median": 28
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 1500000,
+          "min": 1500000,
+          "median": 7500000.0,
+          "max": 13500000,
+          "last": 13500000
+        },
+        "videoRelativeUs": {
+          "first": -204,
+          "min": -204,
+          "median": 25.5,
+          "max": 54,
+          "last": 21
+        },
+        "audioRelativeUs": {
+          "first": -22,
+          "min": -22,
+          "median": -1.0,
+          "max": 128,
+          "last": -6
+        }
+      },
+      "device": "Android TV"
+    },
+    "linked": {
+      "mode": "link",
+      "parameters": {
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "lead": 660
+      },
+      "target_s": 45,
+      "actual_s": 45.0,
+      "outcome": "complete",
+      "route": {},
+      "trigger": [],
+      "total": {
+        "ms": 45000,
+        "in": 1096,
+        "buffers": 0,
+        "rendered": 1073,
+        "displayedFPS": 24.08,
+        "framePTS": 45666666,
+        "audio": 2146064
+      },
+      "steady_after_two_seconds": {
+        "steady": 1021,
+        "fps": 24.0,
+        "gaps": 0,
+        "maxGapMs": 42.41,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 59.43,
+        "stallCount": 0,
+        "sameOrEarlier": 2,
+        "queued": 23
+      },
+      "video_loops": 0,
+      "audio_loops": 0,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": 260063,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 110.1,
+        "min": 110.1,
+        "median": 112.3,
+        "max": 114.5,
+        "last": 114.5
+      },
+      "native_MiB": {
+        "first": 18.7,
+        "min": 18.7,
+        "median": 18.7,
+        "max": 18.7,
+        "last": 18.7
+      },
+      "available_MiB": {
+        "first": 461,
+        "min": 442,
+        "median": 451.5,
+        "max": 461,
+        "last": 442
+      },
+      "temperature_C": {},
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "1/HDR10",
+            "16"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "1"
+          ]
+        ],
+        "sideband_samples_4k": 0,
+        "sample_count": 0,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 86,
+        "p05_p50_p95": [
+          -88,
+          -87,
+          -87
+        ],
+        "first_window": -87.0,
+        "last_window": -87.205,
+        "delta": -0.205,
+        "linear_fit_ppm": -7.92,
+        "block_ms": {
+          "first": -87.0,
+          "min": -87.5,
+          "median": -87.0,
+          "max": -87.0,
+          "last": -87.5
+        },
+        "callback_latency_median": 1
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 1500000,
+          "min": 1500000,
+          "median": 23500000.0,
+          "max": 42500000,
+          "last": 42500000
+        },
+        "videoRelativeUs": {
+          "first": 51,
+          "min": -177,
+          "median": -26.5,
+          "max": 124,
+          "last": -135
+        },
+        "audioRelativeUs": {
+          "first": 181,
+          "min": -15,
+          "median": 256.0,
+          "max": 635,
+          "last": 229
+        }
+      },
+      "host_assisted": {
+        "received": 1112,
+        "consumed": 1096,
+        "AAC": 2171,
+        "fed": 2124,
+        "videoBytes": 37895212,
+        "low": 16,
+        "dry": 0
+      },
+      "device": "Android TV"
+    },
+    "streamlive": {
+      "mode": "link",
+      "parameters": {
+        "tunnel": 1,
+        "peek": 0,
+        "start": 2,
+        "aac": 1,
+        "lead": 660
+      },
+      "target_s": 180,
+      "actual_s": 180.001,
+      "outcome": "complete",
+      "route": {},
+      "trigger": [],
+      "total": {
+        "ms": 180001,
+        "in": 4336,
+        "buffers": 0,
+        "rendered": 4312,
+        "displayedFPS": 24.022,
+        "framePTS": 180625000,
+        "audio": 8629604
+      },
+      "steady_after_two_seconds": {
+        "steady": 4260,
+        "fps": 24.0,
+        "gaps": 0,
+        "maxGapMs": 42.43,
+        "ptsMiss": 0,
+        "reorder": 0
+      },
+      "intervals_ms": {
+        "median": 42,
+        "p99": 42,
+        "allMax": 91.8,
+        "stallCount": 1,
+        "sameOrEarlier": 2,
+        "queued": 24
+      },
+      "video_loops": 0,
+      "audio_loops": 0,
+      "audio_track_underflows": 0,
+      "max_positive_write_gap_us": 264652,
+      "low_memory": false,
+      "resident_MiB": {
+        "first": 110.9,
+        "min": 110.9,
+        "median": 119.4,
+        "max": 125.0,
+        "last": 125.0
+      },
+      "native_MiB": {
+        "first": 18.7,
+        "min": 18.7,
+        "median": 18.7,
+        "max": 18.7,
+        "last": 18.7
+      },
+      "available_MiB": {
+        "first": 515,
+        "min": 462,
+        "median": 476.5,
+        "max": 515,
+        "last": 462
+      },
+      "temperature_C": {
+        "first": 60.0,
+        "min": 58.0,
+        "median": 59.0,
+        "max": 60.0,
+        "last": 58.0
+      },
+      "max_android_thermal_status": 0,
+      "video_layer": {
+        "post_info": [
+          [
+            "3840",
+            "2160",
+            "24000",
+            "1/HDR10",
+            "16"
+          ]
+        ],
+        "vsc": [
+          [
+            "3840",
+            "2160",
+            "3840",
+            "2160",
+            "1"
+          ]
+        ],
+        "sideband_samples_4k": 5,
+        "sample_count": 5,
+        "native_display_ui": [
+          "Physical size: 3840x2160",
+          "Override size: 1920x1080"
+        ],
+        "composition_3840x2160": [
+          "SIDEBAND"
+        ]
+      },
+      "timestamp_delta_ms": {
+        "count": 355,
+        "p05_p50_p95": [
+          -71,
+          -70,
+          -69
+        ],
+        "first_window": -69.09,
+        "last_window": -70.246,
+        "delta": -1.156,
+        "linear_fit_ppm": -9.554,
+        "block_ms": {
+          "first": -69.0,
+          "min": -70.87,
+          "median": -70.0,
+          "max": -69.0,
+          "last": -70.71
+        },
+        "callback_latency_median": 6
+      },
+      "clock_relative_to_monotonic_us": {
+        "elapsedUs": {
+          "first": 1000000,
+          "min": 1000000,
+          "median": 89500000,
+          "max": 177000000,
+          "last": 177000000
+        },
+        "videoRelativeUs": {
+          "first": 141,
+          "min": -466,
+          "median": -202,
+          "max": 141,
+          "last": -420
+        },
+        "audioRelativeUs": {
+          "first": -224,
+          "min": -224,
+          "median": 630,
+          "max": 2100,
+          "last": 2100
+        }
+      },
+      "host_assisted": {
+        "received": 4352,
+        "consumed": 4336,
+        "AAC": 8500,
+        "fed": 8455,
+        "videoBytes": 107602750,
+        "low": 16,
+        "dry": 0
+      },
+      "device": "Android TV"
+    }
+  }
+}

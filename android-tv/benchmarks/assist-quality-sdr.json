@@ -1,0 +1,172 @@
+{
+  "method": "Rec.709, linear mapping from 10-bit Y code to 8-bit Y code, TV range, 12 matching 768x432 crops at frames 16+61i. Compare both sides of hardware HEVC encoding to the original UHD reference. See streamer-scenes.json for region definitions and matching Android crops. Differences include RGB conversion, clipping and decoder rounding.",
+  "profiles": {
+    "10": {
+      "psnr_db": 33.065,
+      "ssim_8x8": 0.936347,
+      "ssim_per_frame": [
+        0.99801,
+        0.998875,
+        0.888358,
+        0.97406,
+        0.95677,
+        0.957568,
+        0.984055,
+        0.895981,
+        0.904458,
+        0.86243,
+        0.905225,
+        0.910376
+      ],
+      "contours": {
+        "edge_rmse": 13.5377,
+        "edge_strength_pct": 70.091,
+        "flat_rmse": 3.5263,
+        "flat_near_edge_rmse": 5.4206,
+        "halo_p95": 0.75
+      },
+      "subpixel_rmse": 3.57895,
+      "mean_luma_error": -0.53852,
+      "encoded_mbps": 7.745
+    },
+    "20": {
+      "psnr_db": 33.423,
+      "ssim_8x8": 0.945629,
+      "ssim_per_frame": [
+        0.998056,
+        0.998934,
+        0.904684,
+        0.979608,
+        0.965903,
+        0.960747,
+        0.985176,
+        0.904821,
+        0.921461,
+        0.877278,
+        0.928872,
+        0.922004
+      ],
+      "contours": {
+        "edge_rmse": 13.0357,
+        "edge_strength_pct": 72.454,
+        "flat_rmse": 3.5262,
+        "flat_near_edge_rmse": 5.2138,
+        "halo_p95": 0.5
+      },
+      "subpixel_rmse": 3.46022,
+      "mean_luma_error": -0.53139,
+      "encoded_mbps": 14.811
+    },
+    "30": {
+      "psnr_db": 33.5173,
+      "ssim_8x8": 0.948411,
+      "ssim_per_frame": [
+        0.997802,
+        0.998943,
+        0.909262,
+        0.980697,
+        0.966361,
+        0.961819,
+        0.985624,
+        0.908531,
+        0.925322,
+        0.885013,
+        0.93551,
+        0.926042
+      ],
+      "contours": {
+        "edge_rmse": 12.9063,
+        "edge_strength_pct": 73.334,
+        "flat_rmse": 3.5306,
+        "flat_near_edge_rmse": 5.1659,
+        "halo_p95": 0.8125
+      },
+      "subpixel_rmse": 3.42973,
+      "mean_luma_error": -0.52369,
+      "encoded_mbps": 21.69
+    },
+    "40": {
+      "psnr_db": 33.5405,
+      "ssim_8x8": 0.949094,
+      "ssim_per_frame": [
+        0.997799,
+        0.998904,
+        0.910229,
+        0.980265,
+        0.966241,
+        0.962084,
+        0.985194,
+        0.909076,
+        0.92847,
+        0.88524,
+        0.938686,
+        0.926941
+      ],
+      "contours": {
+        "edge_rmse": 12.9027,
+        "edge_strength_pct": 73.328,
+        "flat_rmse": 3.5294,
+        "flat_near_edge_rmse": 5.1867,
+        "halo_p95": 1.0
+      },
+      "subpixel_rmse": 3.42473,
+      "mean_luma_error": -0.51885,
+      "encoded_mbps": 27.653
+    },
+    "60": {
+      "psnr_db": 33.6075,
+      "ssim_8x8": 0.950676,
+      "ssim_per_frame": [
+        0.997834,
+        0.998872,
+        0.91134,
+        0.980454,
+        0.966284,
+        0.963774,
+        0.986465,
+        0.918753,
+        0.930916,
+        0.884878,
+        0.941803,
+        0.926735
+      ],
+      "contours": {
+        "edge_rmse": 12.759,
+        "edge_strength_pct": 74.034,
+        "flat_rmse": 3.5302,
+        "flat_near_edge_rmse": 5.1002,
+        "halo_p95": 1.0
+      },
+      "subpixel_rmse": 3.39852,
+      "mean_luma_error": -0.5204,
+      "encoded_mbps": 40.955
+    }
+  },
+  "before_encoding": {
+    "psnr_db": 33.6746,
+    "ssim_8x8": 0.952711,
+    "ssim_per_frame": [
+      0.998383,
+      0.999114,
+      0.914517,
+      0.981365,
+      0.967838,
+      0.965074,
+      0.987937,
+      0.931066,
+      0.934265,
+      0.881284,
+      0.944212,
+      0.92748
+    ],
+    "contours": {
+      "edge_rmse": 12.6691,
+      "edge_strength_pct": 74.787,
+      "flat_rmse": 3.5256,
+      "flat_near_edge_rmse": 5.0516,
+      "halo_p95": 1.0
+    },
+    "subpixel_rmse": 3.36564,
+    "mean_luma_error": -0.52318
+  }
+}

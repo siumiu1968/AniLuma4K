@@ -1,0 +1,41 @@
+{
+  "method": "24 matching 768x432 luma crops, frames 13+61i. Apple GPU output before encoding vs decoded HEVC. Limited range 10-bit PQ, peak code 1023. Edges have reference gradient above 45 codes. Optical output and initial source reconstruction are outside this metric.",
+  "profiles": {
+    "10": {
+      "psnr_pq_dB": 46.669,
+      "luma_rmse": 4.747,
+      "p99_abs": 17,
+      "edge_pixels": 88908,
+      "edge_rmse": 15.617,
+      "retained_edge_gradient_pct": 93.225,
+      "encoded_mbps": 4.343
+    },
+    "20": {
+      "psnr_pq_dB": 48.053,
+      "luma_rmse": 4.048,
+      "p99_abs": 15,
+      "edge_pixels": 88908,
+      "edge_rmse": 13.267,
+      "retained_edge_gradient_pct": 95.444,
+      "encoded_mbps": 6.252
+    },
+    "30": {
+      "psnr_pq_dB": 48.539,
+      "luma_rmse": 3.828,
+      "p99_abs": 14,
+      "edge_pixels": 88908,
+      "edge_rmse": 12.701,
+      "retained_edge_gradient_pct": 96.011,
+      "encoded_mbps": 7.203
+    },
+    "40": {
+      "psnr_pq_dB": 49.08,
+      "luma_rmse": 3.596,
+      "p99_abs": 13,
+      "edge_pixels": 88908,
+      "edge_rmse": 11.821,
+      "retained_edge_gradient_pct": 96.61,
+      "encoded_mbps": 8.393
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # AniLuma4K
 
-**在瀏覽器即時提升動畫解像度，並按畫面調整 HDR。** [English](README.md) · [下載示範播放器](https://github.com/siumiu1968/AniLuma4K/releases/latest) · [M5 Max 測試方法及數據](benchmarks/README.md)
+**在瀏覽器即時提升動畫解像度，並按畫面調整 HDR。** [English](README.md) · [下載示範播放器](https://github.com/siumiu1968/AniLuma4K/releases/latest) · [M5 Max 測試方法及數據](benchmarks/README.md) · [Android TV 實驗](android-tv/README.zh-Hant.md)
 
 AniLuma4K 將 [Anime4K](https://github.com/bloc97/Anime4K) 的影像修復及升頻，與 [HDRTVNet++](https://github.com/xiaom233/HDRTVNet-plus) 的自適應色彩模型結合。影片在本機透過 WebGPU 和背景工作程序處理。升頻和 SDR 轉 HDR 可以一起使用，也可以獨立開關。
 

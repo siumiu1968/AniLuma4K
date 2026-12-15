@@ -1,0 +1,31 @@
+{
+  "scenes": 12,
+  "lattice": 17,
+  "matching_lattice_raw_pq": {
+    "mae": 4.599793967940968e-08,
+    "p95": 1.1920928955078125e-07,
+    "p99": 1.7881393432617188e-07,
+    "max": 3.5762786865234375e-07
+  },
+  "matching_calibration_arm_vs_host": {
+    "mae": 4.2600177607710066e-07,
+    "p95": 3.844499588012695e-06,
+    "p99": 5.0067901611328125e-06,
+    "max": 8.195638656616211e-06
+  },
+  "raw_17_interpolated_vs_web_33_legal_10bit_code_error": {
+    "mae": 0.8058487772941589,
+    "p95": 4.291316986083984,
+    "p99": 10.299849510192871,
+    "max": 54.90194320678711
+  },
+  "neutral_17_step_monotone": true,
+  "white_encoded_nits_range": [
+    289.94518395827896,
+    291.3307627208195
+  ],
+  "black_nits_max": 0.0,
+  "calibrated_table_median_ms": 21.667,
+  "calibrated_table_max_ms": 29.882,
+  "raw_table_median_ms": 16.8765
+}

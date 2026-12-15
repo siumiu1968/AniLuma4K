@@ -1,0 +1,349 @@
+{
+  "device": "Android TV / Android 14 / Mali-G57 / Realtek / 32-bit app",
+  "pipeline": "1920x1080 24 fps AVC (SDR) -> GLES 2x Y and JPEG 4:2:0 -> 3840x2160 MJPEG -> Realtek hardware video plane. AAC tested at zero app gain.",
+  "metrics": "Steady fps and gaps from frame-rendered timestamps after 2s. Gap threshold 1.9 frame intervals. ptsMiss checks frame PTS, not optical panel scanout. CPU% covers only the probe process. Stage fps includes prefill and any waiting. No power meter.",
+  "line_baseline_ssim_y": {
+    "bilinear": 0.976788,
+    "bicubic": 0.981354,
+    "lanczos": 0.981539
+  },
+  "detailed_scene_within_cell_rmse": {
+    "neighbor": 4.89696,
+    "bilinear": 3.64214,
+    "bicubic": 3.42827,
+    "lanczos": 3.27985,
+    "tv": 3.4784
+  },
+  "quality": "Encoded JPEG luma vs the original 4K luma, before panel processing. Line study uses one still. Detailed scene uses 12 frames from Big Buck Bunny. RMSE uses residuals after removal of the local 2x2 mean. Low is better. Corr and SSIM are higher-is-better.",
+  "runs": {
+    "hevc_1080": {
+      "input": "created c2.realtek.video.hevc.decoder",
+      "surface": "surface=1920x1080 view=1920x1080",
+      "render_path": "",
+      "parameters": "",
+      "prefill": "lead frames=0 preloadMs=0",
+      "measure ms": {
+        "ms": 16000.0,
+        "rendered": 387.0
+      },
+      "timing median": {
+        "allMax": 41.67,
+        "stallCount": 0.0,
+        "sameOrEarlier": 0.0,
+        "p99": 42.0
+      },
+      "steady": {
+        "steady": 339.0,
+        "fps": 24.0,
+        "gaps": 0.0,
+        "maxGapMs": 41.67,
+        "ptsMiss": 0.0,
+        "reorder": 0.0
+      },
+      "texture_blend": null,
+      "audio_timestamps": null,
+      "completed_wall_run": true,
+      "overload_stop": null
+    },
+    "hevc_2160": {
+      "input": "created c2.realtek.video.hevc.decoder",
+      "surface": "surface=1920x1080 view=1920x1080",
+      "render_path": "",
+      "parameters": "",
+      "prefill": "lead frames=0 preloadMs=0",
+      "measure ms": {
+        "ms": 16000.0,
+        "rendered": 387.0
+      },
+      "timing median": {
+        "allMax": 41.67,
+        "stallCount": 0.0,
+        "sameOrEarlier": 0.0,
+        "p99": 42.0
+      },
+      "steady": {
+        "steady": 339.0,
+        "fps": 24.0,
+        "gaps": 0.0,
+        "maxGapMs": 41.67,
+        "ptsMiss": 0.0,
+        "reorder": 0.0
+      },
+      "texture_blend": null,
+      "audio_timestamps": null,
+      "completed_wall_run": true,
+      "overload_stop": null
+    },
+    "cnn90": {
+      "input": "source=avcodec NEON 1920x1080 frame threads=2",
+      "surface": "surface=3840x2160 view=1920x1080",
+      "render_path": "GPU=Mali-G57 model=4 planar=true direct=true shared=1 compute=1 aan=true split=4 clip=0",
+      "parameters": "pipeline slots=6 encoders=2 transform=true Q=90 fast=0",
+      "prefill": "",
+      "produced": {
+        "produced": 118.0,
+        "fps": 10.68,
+        "CPU%": 80.93,
+        "avgKB": 799.38,
+        "maxKB": 809.0
+      },
+      "texture_blend": null,
+      "audio_timestamps": null,
+      "completed_wall_run": null,
+      "overload_stop": null
+    },
+    "hybridline": {
+      "input": "source=avcodec NEON 1920x1080 frame threads=2",
+      "surface": "surface=3840x2160 view=1920x1080",
+      "render_path": "GPU=Mali-G57 model=9 planar=true direct=true shared=1 compute=1 aan=true split=4 clip=0",
+      "parameters": "pipeline slots=6 encoders=2 transform=true Q=90 fast=0",
+      "prefill": "",
+      "produced": {
+        "produced": 281.0,
+        "fps": 25.48,
+        "CPU%": 146.2,
+        "avgKB": 781.3,
+        "maxKB": 794.0
+      },
+      "texture_blend": "texture blend=1",
+      "audio_timestamps": null,
+      "completed_wall_run": null,
+      "overload_stop": null
+    },
+    "springfull": {
+      "input": "source=avcodec NEON 1920x1080 frame threads=2",
+      "surface": "surface=1920x1080 view=1920x1080",
+      "render_path": "GPU=Mali-G57 model=9 planar=true direct=true shared=1 compute=1 aan=true split=4 clip=1",
+      "parameters": "pipeline slots=6 encoders=2 transform=true Q=90 fast=0",
+      "prefill": "buffered=28 lead=400 preloadMs=1091",
+      "measure ms": {
+        "ms": 73011.0,
+        "rendered": 1743.0
+      },
+      "produced": {
+        "produced": 1790.0,
+        "fps": 24.1,
+        "CPU%": 130.97,
+        "avgKB": 422.5,
+        "maxKB": 1027.0
+      },
+      "timing median": {
+        "allMax": 67.4,
+        "stallCount": 0.0,
+        "sameOrEarlier": 0.0,
+        "p99": 42.0
+      },
+      "steady": {
+        "steady": 1691.0,
+        "fps": 24.0,
+        "gaps": 0.0,
+        "maxGapMs": 42.46,
+        "ptsMiss": 0.0,
+        "reorder": 0.0
+      },
+      "ready": {
+        "low": 18.0,
+        "empty": 0.0
+      },
+      "texture_blend": "texture blend=1",
+      "audio_timestamps": "A/V samples=141 p05,50,95 ms=-71,-71,-70 callbackDelayMs=35 clkRawMs=-181",
+      "completed_wall_run": true,
+      "overload_stop": null
+    },
+    "longrun": {
+      "input": "source=avcodec NEON 1920x1080 frame threads=2",
+      "surface": "surface=1920x1080 view=1920x1080",
+      "render_path": "GPU=Mali-G57 model=9 planar=true direct=true shared=1 compute=1 aan=true split=4 clip=2",
+      "parameters": "pipeline slots=6 encoders=2 transform=true Q=90 fast=0",
+      "prefill": "buffered=28 lead=400 preloadMs=1112",
+      "measure ms": {
+        "ms": 110013.0,
+        "rendered": 2632.0
+      },
+      "produced": {
+        "produced": 2678.0,
+        "fps": 24.05,
+        "CPU%": 221.65,
+        "avgKB": 1239.68,
+        "maxKB": 1676.0
+      },
+      "timing median": {
+        "allMax": 58.54,
+        "stallCount": 0.0,
+        "sameOrEarlier": 4.0,
+        "p99": 42.0
+      },
+      "steady": {
+        "steady": 2579.0,
+        "fps": 24.0,
+        "gaps": 0.0,
+        "maxGapMs": 42.45,
+        "ptsMiss": 0.0,
+        "reorder": 0.0
+      },
+      "ready": {
+        "low": 14.0,
+        "empty": 0.0
+      },
+      "texture_blend": "texture blend=1",
+      "audio_timestamps": "A/V samples=215 p05,50,95 ms=-62,-61,-61 callbackDelayMs=11 clkRawMs=-249",
+      "completed_wall_run": true,
+      "overload_stop": null
+    }
+  },
+  "line_art": {
+    "cnn90": {
+      "ssim_y": 0.986574,
+      "psnr_y_db": 37.442129,
+      "bilinear": {
+        "within_cell_rmse": 4.36568,
+        "corr": 0.72989,
+        "contrast_ratio": 0.54502
+      },
+      "bicubic": {
+        "within_cell_rmse": 4.07624,
+        "corr": 0.75476,
+        "contrast_ratio": 0.67224
+      },
+      "lanczos": {
+        "within_cell_rmse": 3.88682,
+        "corr": 0.77784,
+        "contrast_ratio": 0.72777
+      },
+      "tv": {
+        "within_cell_rmse": 2.92042,
+        "corr": 0.88122,
+        "contrast_ratio": 0.91182
+      }
+    },
+    "line8": {
+      "ssim_y": 0.983808,
+      "psnr_y_db": 35.299653,
+      "bilinear": {
+        "within_cell_rmse": 4.36568,
+        "corr": 0.72989,
+        "contrast_ratio": 0.54502
+      },
+      "bicubic": {
+        "within_cell_rmse": 4.07624,
+        "corr": 0.75476,
+        "contrast_ratio": 0.67224
+      },
+      "lanczos": {
+        "within_cell_rmse": 3.88682,
+        "corr": 0.77784,
+        "contrast_ratio": 0.72777
+      },
+      "tv": {
+        "within_cell_rmse": 3.83185,
+        "corr": 0.79881,
+        "contrast_ratio": 0.6426
+      }
+    },
+    "student8": {
+      "ssim_y": 0.983814,
+      "psnr_y_db": 35.684501,
+      "bilinear": {
+        "within_cell_rmse": 4.36568,
+        "corr": 0.72989,
+        "contrast_ratio": 0.54502
+      },
+      "bicubic": {
+        "within_cell_rmse": 4.07624,
+        "corr": 0.75476,
+        "contrast_ratio": 0.67224
+      },
+      "lanczos": {
+        "within_cell_rmse": 3.88682,
+        "corr": 0.77784,
+        "contrast_ratio": 0.72777
+      },
+      "tv": {
+        "within_cell_rmse": 3.74489,
+        "corr": 0.79479,
+        "contrast_ratio": 0.76901
+      }
+    },
+    "student12": {
+      "ssim_y": 0.984143,
+      "psnr_y_db": 35.851722,
+      "bilinear": {
+        "within_cell_rmse": 4.36568,
+        "corr": 0.72989,
+        "contrast_ratio": 0.54502
+      },
+      "bicubic": {
+        "within_cell_rmse": 4.07624,
+        "corr": 0.75476,
+        "contrast_ratio": 0.67224
+      },
+      "lanczos": {
+        "within_cell_rmse": 3.88682,
+        "corr": 0.77784,
+        "contrast_ratio": 0.72777
+      },
+      "tv": {
+        "within_cell_rmse": 3.64917,
+        "corr": 0.80658,
+        "contrast_ratio": 0.83682
+      }
+    },
+    "student16": {
+      "ssim_y": 0.984664,
+      "psnr_y_db": 36.101213,
+      "bilinear": {
+        "within_cell_rmse": 4.36568,
+        "corr": 0.72989,
+        "contrast_ratio": 0.54502
+      },
+      "bicubic": {
+        "within_cell_rmse": 4.07624,
+        "corr": 0.75476,
+        "contrast_ratio": 0.67224
+      },
+      "lanczos": {
+        "within_cell_rmse": 3.88682,
+        "corr": 0.77784,
+        "contrast_ratio": 0.72777
+      },
+      "tv": {
+        "within_cell_rmse": 3.53122,
+        "corr": 0.81973,
+        "contrast_ratio": 0.82498
+      }
+    },
+    "hybridline": {
+      "ssim_y": 0.983621,
+      "psnr_y_db": 35.818464,
+      "bilinear": {
+        "within_cell_rmse": 4.36568,
+        "corr": 0.72989,
+        "contrast_ratio": 0.54502
+      },
+      "bicubic": {
+        "within_cell_rmse": 4.07624,
+        "corr": 0.75476,
+        "contrast_ratio": 0.67224
+      },
+      "lanczos": {
+        "within_cell_rmse": 3.88682,
+        "corr": 0.77784,
+        "contrast_ratio": 0.72777
+      },
+      "tv": {
+        "within_cell_rmse": 3.67144,
+        "corr": 0.80481,
+        "contrast_ratio": 0.75623
+      }
+    }
+  },
+  "detailed_scene_ssim_y": {
+    "bilinear": 0.948434,
+    "bicubic": 0.960137,
+    "lanczos": 0.962697,
+    "async90": 0.958824,
+    "densefinal": 0.955282,
+    "hybrid": 0.958756,
+    "cnn_fixtures": 0.961853
+  }
+}

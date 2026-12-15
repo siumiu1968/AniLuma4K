@@ -1,0 +1,208 @@
+{
+  "motion_px_per_frame": [
+    1,
+    0
+  ],
+  "method": "H.264 1080p 24 fps pan made from a 4K monochrome chart. 24 registered 768x432 crops. Edge strength relative to ground truth (100% ideal), other errors in 8-bit limited range luma. Halo p95 measures out-of-range luma beyond the local reference on flats near edges. Shimmer is motion-compensated temporal RMS.",
+  "modes": {
+    "0": {
+      "psnr_db": 23.29681,
+      "edge_rmse": 37.42642,
+      "edge_strength_pct": 54.86017,
+      "flat_near_edge_mae": 4.061,
+      "halo_p95": 7.94118,
+      "shimmer_rms": 2.30358,
+      "edge_shimmer_rms": 4.75273
+    },
+    "11": {
+      "psnr_db": 24.02181,
+      "edge_rmse": 33.64336,
+      "edge_strength_pct": 66.14045,
+      "flat_near_edge_mae": 8.05781,
+      "halo_p95": 18.96471,
+      "shimmer_rms": 3.29062,
+      "edge_shimmer_rms": 6.68431
+    },
+    "12": {
+      "psnr_db": 24.40851,
+      "edge_rmse": 32.16134,
+      "edge_strength_pct": 69.18777,
+      "flat_near_edge_mae": 7.98148,
+      "halo_p95": 18.52942,
+      "shimmer_rms": 3.05199,
+      "edge_shimmer_rms": 6.27739
+    },
+    "13": {
+      "psnr_db": 25.106,
+      "edge_rmse": 29.55473,
+      "edge_strength_pct": 71.61177,
+      "flat_near_edge_mae": 6.09882,
+      "halo_p95": 15.0,
+      "shimmer_rms": 2.96655,
+      "edge_shimmer_rms": 6.19751
+    },
+    "14": {
+      "psnr_db": 25.10469,
+      "edge_rmse": 29.56142,
+      "edge_strength_pct": 71.58726,
+      "flat_near_edge_mae": 6.08983,
+      "halo_p95": 15.0,
+      "shimmer_rms": 2.96673,
+      "edge_shimmer_rms": 6.19864
+    },
+    "15": {
+      "psnr_db": 25.18556,
+      "edge_rmse": 29.20813,
+      "edge_strength_pct": 72.06517,
+      "flat_near_edge_mae": 6.09343,
+      "halo_p95": 15.0,
+      "shimmer_rms": 2.89673,
+      "edge_shimmer_rms": 5.43891
+    },
+    "16": {
+      "psnr_db": 25.0431,
+      "edge_rmse": 29.64813,
+      "edge_strength_pct": 71.04079,
+      "flat_near_edge_mae": 6.45893,
+      "halo_p95": 14.67059,
+      "shimmer_rms": 2.59357,
+      "edge_shimmer_rms": 4.86537
+    },
+    "17": {
+      "psnr_db": 25.15021,
+      "edge_rmse": 29.37688,
+      "edge_strength_pct": 70.41579,
+      "flat_near_edge_mae": 6.31545,
+      "halo_p95": 13.48236,
+      "shimmer_rms": 2.66632,
+      "edge_shimmer_rms": 5.29304
+    },
+    "18": {
+      "psnr_db": 24.77614,
+      "edge_rmse": 30.69346,
+      "edge_strength_pct": 69.8393,
+      "flat_near_edge_mae": 6.97758,
+      "halo_p95": 15.81177,
+      "shimmer_rms": 2.60595,
+      "edge_shimmer_rms": 4.81285
+    },
+    "19": {
+      "psnr_db": 25.04359,
+      "edge_rmse": 29.64936,
+      "edge_strength_pct": 71.02039,
+      "flat_near_edge_mae": 6.44414,
+      "halo_p95": 14.67059,
+      "shimmer_rms": 2.59274,
+      "edge_shimmer_rms": 4.86364
+    },
+    "20": {
+      "psnr_db": 25.09166,
+      "edge_rmse": 29.51406,
+      "edge_strength_pct": 71.26373,
+      "flat_near_edge_mae": 6.28168,
+      "halo_p95": 14.84706,
+      "shimmer_rms": 2.57919,
+      "edge_shimmer_rms": 4.82915
+    },
+    "21": {
+      "psnr_db": 25.10512,
+      "edge_rmse": 29.56061,
+      "edge_strength_pct": 71.58365,
+      "flat_near_edge_mae": 6.08673,
+      "halo_p95": 15.0,
+      "shimmer_rms": 2.9667,
+      "edge_shimmer_rms": 6.19763
+    },
+    "22": {
+      "psnr_db": 25.04621,
+      "edge_rmse": 29.61919,
+      "edge_strength_pct": 71.15765,
+      "flat_near_edge_mae": 6.58981,
+      "halo_p95": 14.67059,
+      "shimmer_rms": 2.59078,
+      "edge_shimmer_rms": 4.86495
+    },
+    "23": {
+      "psnr_db": 24.96195,
+      "edge_rmse": 30.0957,
+      "edge_strength_pct": 69.4389,
+      "flat_near_edge_mae": 5.77002,
+      "halo_p95": 13.28235,
+      "shimmer_rms": 2.50227,
+      "edge_shimmer_rms": 4.64581
+    },
+    "24": {
+      "psnr_db": 25.08907,
+      "edge_rmse": 29.61372,
+      "edge_strength_pct": 70.63129,
+      "flat_near_edge_mae": 6.1305,
+      "halo_p95": 13.81176,
+      "shimmer_rms": 2.61783,
+      "edge_shimmer_rms": 5.32743
+    },
+    "25": {
+      "psnr_db": 25.14911,
+      "edge_rmse": 29.38273,
+      "edge_strength_pct": 70.39207,
+      "flat_near_edge_mae": 6.31379,
+      "halo_p95": 13.38824,
+      "shimmer_rms": 2.66311,
+      "edge_shimmer_rms": 5.28827
+    },
+    "26": {
+      "psnr_db": 25.03437,
+      "edge_rmse": 29.65771,
+      "edge_strength_pct": 70.92946,
+      "flat_near_edge_mae": 6.41042,
+      "halo_p95": 14.50589,
+      "shimmer_rms": 2.60143,
+      "edge_shimmer_rms": 4.77491
+    },
+    "27": {
+      "psnr_db": 25.08135,
+      "edge_rmse": 29.36141,
+      "edge_strength_pct": 72.04555,
+      "flat_near_edge_mae": 6.92749,
+      "halo_p95": 15.0,
+      "shimmer_rms": 2.66543,
+      "edge_shimmer_rms": 4.92192
+    },
+    "29": {
+      "psnr_db": 24.99472,
+      "edge_rmse": 29.86843,
+      "edge_strength_pct": 70.17365,
+      "flat_near_edge_mae": 6.07674,
+      "halo_p95": 13.81176,
+      "shimmer_rms": 2.57125,
+      "edge_shimmer_rms": 4.67215
+    },
+    "30": {
+      "psnr_db": 25.06215,
+      "edge_rmse": 29.80779,
+      "edge_strength_pct": 70.04229,
+      "flat_near_edge_mae": 5.0472,
+      "halo_p95": 13.12941,
+      "shimmer_rms": 2.44551,
+      "edge_shimmer_rms": 4.64407
+    },
+    "31": {
+      "psnr_db": 25.0421,
+      "edge_rmse": 29.64568,
+      "edge_strength_pct": 70.13069,
+      "flat_near_edge_mae": 5.94462,
+      "halo_p95": 13.0,
+      "shimmer_rms": 2.62202,
+      "edge_shimmer_rms": 4.75158
+    },
+    "32": {
+      "psnr_db": 24.99278,
+      "edge_rmse": 29.91126,
+      "edge_strength_pct": 69.67067,
+      "flat_near_edge_mae": 5.86328,
+      "halo_p95": 13.76471,
+      "shimmer_rms": 2.56044,
+      "edge_shimmer_rms": 4.62448
+    }
+  },
+  "capture_note": "Modes 30–32 measured in an offscreen queue. Duplicate control and mode 29 measurements matched window captures."
+}

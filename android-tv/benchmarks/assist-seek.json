@@ -1,0 +1,45 @@
+{
+  "method": "42 prerecorded fMP4 segments, SDR 4K HEVC Main10 and AAC. FFmpeg seeks over loopback HTTPS on macOS. Tests decoded video timestamps, not live render latency, LAN streaming, Android playback or speakers.",
+  "timing": {
+    "fps": "24000/1001",
+    "segments": 42,
+    "video_pictures": 1008,
+    "audio_packets": 1971,
+    "missing_timestamps": 0,
+    "max_first_packet_skew_ms": 20.667,
+    "peak_segment_mbps": 38.995,
+    "independent_SDR_starts": 42
+  },
+  "seeks": [
+    {
+      "requested_s": 0.098,
+      "first_frame": 3,
+      "pts_s": 0.125125
+    },
+    {
+      "requested_s": 32.123,
+      "first_frame": 771,
+      "pts_s": 32.157125
+    },
+    {
+      "requested_s": 1.35,
+      "first_frame": 33,
+      "pts_s": 1.376375
+    },
+    {
+      "requested_s": 41.86,
+      "first_frame": 1004,
+      "pts_s": 41.875167
+    },
+    {
+      "requested_s": 15.4,
+      "first_frame": 370,
+      "pts_s": 15.432083
+    },
+    {
+      "requested_s": 31.97,
+      "first_frame": 767,
+      "pts_s": 31.990292
+    }
+  ]
+}

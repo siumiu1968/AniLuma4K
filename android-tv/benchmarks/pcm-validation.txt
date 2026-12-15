@@ -1,0 +1,17 @@
+567042 selection and rational timestamp checks passed
+direction=1 toneHz=440 SNR_dB=94.98
+direction=1 toneHz=1000 SNR_dB=94.58
+direction=1 toneHz=8000 SNR_dB=95.39
+direction=1 toneHz=16000 SNR_dB=84.28
+direction=1 toneHz=20000 SNR_dB=69.14
+direction=-1 toneHz=440 SNR_dB=94.35
+direction=-1 toneHz=1000 SNR_dB=95.15
+direction=-1 toneHz=8000 SNR_dB=95.61
+direction=-1 toneHz=16000 SNR_dB=84.19
+direction=-1 toneHz=20000 SNR_dB=69.16
+ppm=0.00 hour_max_us=0 edits=0 clockTrim locked=true stopped=false referenceUs=-80970 rawUs=-81251 contentUs=-81251 applied=0 inserted=0 removed=0
+ppm=10.31 hour_max_us=657 edits=1756 clockTrim locked=true stopped=false referenceUs=-81132 rawUs=-118352 contentUs=-81810 applied=1754 inserted=1756 removed=0
+ppm=-10.31 hour_max_us=706 edits=1755 clockTrim locked=true stopped=false referenceUs=-80807 rawUs=-44150 contentUs=-80712 applied=-1755 inserted=0 removed=1755
+ppm=17.00 hour_max_us=871 edits=2902 clockTrim locked=true stopped=false referenceUs=-81238 rawUs=-142426 contentUs=-81988 applied=2901 inserted=2902 removed=0
+ppm=-17.00 hour_max_us=912 edits=2902 clockTrim locked=true stopped=false referenceUs=-80702 rawUs=-20076 contentUs=-80493 applied=-2900 inserted=0 removed=2902
+371756 playback budget checks passed

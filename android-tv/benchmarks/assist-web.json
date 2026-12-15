@@ -1,0 +1,291 @@
+{
+  "method": "Local synthetic 3840x2160 24 fps tests at 22 Mbps in real-time mode. Check the decoder configuration record, not the requested HEVC codec string. The 48-frame probe times out after 4.5 s per configuration. Headless WKWebView is a separate test environment and has different scheduling from a visible Safari tab. A failed I420P10 construction only characterizes that input path.",
+  "runs": {
+    "Chromium 158, 48 frames": [
+      {
+        "codec": "hvc1.1.6.L150.B0",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 48,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          }
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L150.B0",
+        "prefer-hardware": false,
+        "no-preference": false
+      },
+      {
+        "codec": "hvc1.2.4.L153.B0",
+        "prefer-hardware": false,
+        "no-preference": false
+      },
+      {
+        "codec": "hvc1.2.4.L153.90",
+        "prefer-hardware": false,
+        "no-preference": false
+      },
+      {
+        "codec": "hev1.2.4.L153.90",
+        "prefer-hardware": false,
+        "no-preference": false
+      },
+      {
+        "codec": "hvc1.2.4.L153",
+        "prefer-hardware": false,
+        "no-preference": false
+      },
+      {
+        "codec": "avc1.640033",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 48,
+          "firstKey": true
+        },
+        "no-preference": true
+      }
+    ],
+    "macOS WKWebView, one frame": [
+      {
+        "codec": "hvc1.1.6.L150.B0",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 1,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          }
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L150.B0",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 1,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          }
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L153.B0",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 1,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          }
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L153.90",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 1,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          }
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hev1.2.4.L153.90",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 1,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          }
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L153",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 1,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          }
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "avc1.640033",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 1,
+          "firstKey": true
+        },
+        "no-preference": true
+      }
+    ],
+    "macOS WKWebView, 48 frames": [
+      {
+        "codec": "hvc1.1.6.L150.B0",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 7,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          },
+          "error": "timeout"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L150.B0",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 4,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          },
+          "error": "timeout"
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L153.B0",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 4,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          },
+          "error": "timeout"
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L153.90",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 4,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          },
+          "error": "timeout"
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hev1.2.4.L153.90",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 2,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          },
+          "error": "timeout"
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "hvc1.2.4.L153",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 2,
+          "firstKey": true,
+          "hvcC": {
+            "profile": 1,
+            "lumaBits": 8,
+            "chromaBits": 8
+          },
+          "error": "EncodingError"
+        },
+        "I420P10": {
+          "packets": 0,
+          "error": "TypeError"
+        },
+        "no-preference": true
+      },
+      {
+        "codec": "avc1.640033",
+        "prefer-hardware": true,
+        "I420": {
+          "packets": 48,
+          "firstKey": true
+        },
+        "no-preference": true
+      }
+    ]
+  }
+}

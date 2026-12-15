@@ -1,0 +1,95 @@
+{
+  "inspection": "Hardware inventory taken before the playback tests. Codec capabilities are separate from measured playback.",
+  "model": "Google TV Streamer",
+  "soc": "MT8696",
+  "os": "14",
+  "abi": "armeabi-v7a,armeabi",
+  "freq_max_kHz": 2000000,
+  "physical_logical": [
+    "Physical size: 3840x2160",
+    "Override size: 1920x1080"
+  ],
+  "display": [
+    "framebufferSpace=ProjectionSpace{bounds=Rect(0, 0, 1920, 1080), content=Rect(0, 0, 1920, 1080), orientation=ROTATION_0}",
+    "displaySpace=ProjectionSpace{bounds=Rect(0, 0, 3840, 2160), content=Rect(0, 0, 3840, 2160), orientation=ROTATION_0}",
+    "GLES: Imagination Technologies, PowerVR Rogue GE9215, OpenGL ES 3.2 build 23.2@6468538",
+    "hdr type: DOLBY",
+    "hdr type: HDR10",
+    "hdr type: HLG"
+  ],
+  "dumpsys_media_player_types": [
+    "video/3gpp",
+    "video/av01",
+    "video/avc",
+    "video/dolby-vision",
+    "video/hevc",
+    "video/mp4v-es",
+    "video/mpeg2",
+    "video/x-vnd.on2.vp8",
+    "video/x-vnd.on2.vp9"
+  ],
+  "video_codecs": {
+    "c2.mtk.avc.decoder": {
+      "hw": true,
+      "Main10HDR10": false,
+      "driver_mentions_tunnel": true,
+      "xml": {
+        "size": "4096x2304",
+        "blocks-per-second": "1-2211840",
+        "tunneled-playback": true,
+        "performance-point-3840x2160": "60"
+      }
+    },
+    "c2.mtk.hevc.decoder": {
+      "hw": true,
+      "Main10HDR10": true,
+      "driver_mentions_tunnel": true,
+      "xml": {
+        "size": "4096x2304",
+        "blocks-per-second": "1-2211840",
+        "tunneled-playback": true,
+        "performance-point-3840x2160": "60"
+      }
+    },
+    "c2.mtk.vp9.decoder": {
+      "hw": true,
+      "Main10HDR10": false,
+      "driver_mentions_tunnel": true,
+      "xml": {
+        "size": "4096x2304",
+        "blocks-per-second": "1-2211840",
+        "tunneled-playback": true,
+        "performance-point-3840x2160": "60"
+      }
+    },
+    "c2.mtk.av1.decoder": {
+      "hw": true,
+      "Main10HDR10": true,
+      "driver_mentions_tunnel": true,
+      "xml": {
+        "size": "4096x2304",
+        "blocks-per-second": "1-2211840",
+        "tunneled-playback": true,
+        "performance-point-3840x2160": "60"
+      }
+    },
+    "c2.mtk.avc.encoder": {
+      "hw": true,
+      "Main10HDR10": false,
+      "driver_mentions_tunnel": false,
+      "xml": {
+        "size": "1920x1080",
+        "blocks-per-second": "1-489600"
+      }
+    },
+    "c2.mtk.hevc.encoder": {
+      "hw": true,
+      "Main10HDR10": false,
+      "driver_mentions_tunnel": false,
+      "xml": {
+        "size": "1920x1088",
+        "blocks-per-second": "1-489600"
+      }
+    }
+  }
+}

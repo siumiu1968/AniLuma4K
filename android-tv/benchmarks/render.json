@@ -1,0 +1,152 @@
+{
+  "units": "Offline SDR to PQ transform on the TV. CPU percent is process time versus one logical CPU. FPS excludes display. Sender timings include prefill and pipe backpressure. See playback data for actual cadence.",
+  "host_assisted": {
+    "streamlive": {
+      "host": "Apple M5 Max",
+      "timing": {
+        "done": 4352,
+        "output": 4352,
+        "elapsed": 178.811,
+        "fps": 24.339,
+        "gpuMS": 0.972
+      },
+      "bitstream": {
+        "bytes": 107602750,
+        "mean": "4.75Mbps",
+        "LUTs": 91,
+        "tableMS": 20.47
+      },
+      "sent": {
+        "sent": 4352,
+        "packets": 8500
+      }
+    },
+    "gslinked": {
+      "host": "Apple M5 Max",
+      "timing": {
+        "done": 1592,
+        "output": 1592,
+        "elapsed": 63.824,
+        "fps": 24.944,
+        "gpuMS": 1.0516
+      },
+      "bitstream": {
+        "bytes": 52720601,
+        "mean": "6.36Mbps",
+        "LUTs": 34,
+        "tableMS": 23.22
+      },
+      "sent": {
+        "sent": 1592,
+        "packets": 3109
+      }
+    },
+    "gssignal": {
+      "host": "Apple M5 Max",
+      "timing": {
+        "done": 1472,
+        "output": 1472,
+        "elapsed": 58.814,
+        "fps": 25.028,
+        "gpuMS": 1.0537
+      },
+      "bitstream": {
+        "bytes": 48065746,
+        "mean": "6.27Mbps",
+        "LUTs": 31,
+        "tableMS": 33.59
+      },
+      "sent": {
+        "sent": 1472,
+        "packets": 2875
+      }
+    }
+  },
+  "colorfast": {
+    "options": {
+      "frames": 300,
+      "cube": 17,
+      "twotap": 1,
+      "encode": 0,
+      "save": 0
+    },
+    "results": {
+      "frames": 300,
+      "totalMs": 6450,
+      "fps": 46.51,
+      "warmFPS": 47.59,
+      "encoderMs": 0.0,
+      "CPU%": 191.82
+    },
+    "timing": {
+      "source": 300,
+      "AVC": 5.29,
+      "submit": 0.28,
+      "map": 15.25
+    },
+    "lut": {
+      "scheduled": 7,
+      "applied": 7,
+      "averageMs": 18.71,
+      "peakMs": 22
+    }
+  },
+  "colorfull": {
+    "options": {
+      "frames": 300,
+      "cube": 17,
+      "twotap": 0,
+      "encode": 0,
+      "save": 0
+    },
+    "results": {
+      "frames": 300,
+      "totalMs": 8110,
+      "fps": 36.99,
+      "warmFPS": 37.48,
+      "encoderMs": 0.0,
+      "CPU%": 147.26
+    },
+    "timing": {
+      "source": 300,
+      "AVC": 2.27,
+      "submit": 0.25,
+      "map": 23.9
+    },
+    "lut": {
+      "scheduled": 7,
+      "applied": 7,
+      "averageMs": 18.43,
+      "peakMs": 20
+    }
+  },
+  "kvscene": {
+    "options": {
+      "frames": 48,
+      "cube": 17,
+      "twotap": 0,
+      "encode": 1,
+      "save": 1
+    },
+    "results": {
+      "frames": 48,
+      "totalMs": 45323,
+      "fps": 1.06,
+      "warmFPS": 1.06,
+      "encoderMs": 930.86,
+      "CPU%": 284.38
+    },
+    "timing": {
+      "source": 48,
+      "AVC": 6.15,
+      "submit": 0.3,
+      "map": 5.03
+    },
+    "lut": {
+      "scheduled": 1,
+      "applied": 1,
+      "averageMs": 19.0,
+      "peakMs": 19
+    }
+  }
+}

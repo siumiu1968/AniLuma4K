@@ -1,0 +1,32 @@
+{
+  "method": "Same charts as the Android tests. 48-frame 24 Hz 4K HEVC Main10 Rec.709, 40 Mbps target. Decode and align frames 8 through 31 before scoring. Edge metrics are limited-range, in 8-bit Y codes.",
+  "pans": {
+    "x": {
+      "psnr_db": 26.99352,
+      "edge_rmse": 23.5842,
+      "edge_strength_pct": 80.88427,
+      "flat_near_edge_mae": 3.4301,
+      "halo_p95": 10.75,
+      "shimmer_rms": 1.68307,
+      "edge_shimmer_rms": 3.58073
+    },
+    "y": {
+      "psnr_db": 26.99642,
+      "edge_rmse": 23.57299,
+      "edge_strength_pct": 80.93353,
+      "flat_near_edge_mae": 3.47663,
+      "halo_p95": 11.0,
+      "shimmer_rms": 1.644,
+      "edge_shimmer_rms": 3.45064
+    },
+    "xy": {
+      "psnr_db": 27.00003,
+      "edge_rmse": 23.54006,
+      "edge_strength_pct": 80.98798,
+      "flat_near_edge_mae": 3.46373,
+      "halo_p95": 11.0,
+      "shimmer_rms": 2.16699,
+      "edge_shimmer_rms": 4.67603
+    }
+  }
+}

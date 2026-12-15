@@ -1,0 +1,305 @@
+{
+  "comparison": "Three 1024 by 576 crops of frame zero. Edge mask uses the bilinear central difference, 12 to 100 on an 8-bit scale. Sharp mask starts at 36. Flat patches have derivative below 1 and axial differences below 2. A larger gradient is not proof of higher fidelity or panel resolution. Captures disable pacing.",
+  "modes": {
+    "0": {
+      "face": {
+        "edge_gain_pct": 0.0,
+        "high_contrast_gain_pct": 0.0,
+        "flat_change_mae_8bit": 0.0,
+        "flat_change_99pct_8bit": 0.0,
+        "mean_brightness_delta": 0.0
+      },
+      "lettering": {
+        "edge_gain_pct": 0.0,
+        "high_contrast_gain_pct": 0.0,
+        "flat_change_mae_8bit": 0.0,
+        "flat_change_99pct_8bit": 0.0,
+        "mean_brightness_delta": 0.0
+      },
+      "small_figures": {
+        "edge_gain_pct": 0.0,
+        "high_contrast_gain_pct": 0.0,
+        "flat_change_mae_8bit": 0.0,
+        "flat_change_99pct_8bit": 0.0,
+        "mean_brightness_delta": 0.0
+      }
+    },
+    "9": {
+      "face": {
+        "edge_gain_pct": 21.41,
+        "high_contrast_gain_pct": 22.21,
+        "flat_change_mae_8bit": 0.296,
+        "flat_change_99pct_8bit": 2.06,
+        "mean_brightness_delta": 0.0352
+      },
+      "lettering": {
+        "edge_gain_pct": 18.03,
+        "high_contrast_gain_pct": 22.1,
+        "flat_change_mae_8bit": 0.137,
+        "flat_change_99pct_8bit": 1.28,
+        "mean_brightness_delta": -0.0553
+      },
+      "small_figures": {
+        "edge_gain_pct": 24.62,
+        "high_contrast_gain_pct": 26.64,
+        "flat_change_mae_8bit": 0.081,
+        "flat_change_99pct_8bit": 1.08,
+        "mean_brightness_delta": -0.0452
+      }
+    },
+    "11": {
+      "face": {
+        "edge_gain_pct": 16.38,
+        "high_contrast_gain_pct": 14.97,
+        "flat_change_mae_8bit": 0.348,
+        "flat_change_99pct_8bit": 2.2,
+        "mean_brightness_delta": 0.0765
+      },
+      "lettering": {
+        "edge_gain_pct": 16.42,
+        "high_contrast_gain_pct": 16.79,
+        "flat_change_mae_8bit": 0.186,
+        "flat_change_99pct_8bit": 1.64,
+        "mean_brightness_delta": -0.0924
+      },
+      "small_figures": {
+        "edge_gain_pct": 21.94,
+        "high_contrast_gain_pct": 22.72,
+        "flat_change_mae_8bit": 0.106,
+        "flat_change_99pct_8bit": 1.43,
+        "mean_brightness_delta": -0.0711
+      }
+    },
+    "12": {
+      "face": {
+        "edge_gain_pct": 21.61,
+        "high_contrast_gain_pct": 22.63,
+        "flat_change_mae_8bit": 0.3,
+        "flat_change_99pct_8bit": 2.0,
+        "mean_brightness_delta": 0.0009
+      },
+      "lettering": {
+        "edge_gain_pct": 17.31,
+        "high_contrast_gain_pct": 21.59,
+        "flat_change_mae_8bit": 0.143,
+        "flat_change_99pct_8bit": 1.28,
+        "mean_brightness_delta": -0.0607
+      },
+      "small_figures": {
+        "edge_gain_pct": 24.72,
+        "high_contrast_gain_pct": 27.76,
+        "flat_change_mae_8bit": 0.077,
+        "flat_change_99pct_8bit": 1.14,
+        "mean_brightness_delta": -0.0365
+      }
+    },
+    "19": {
+      "face": {
+        "edge_gain_pct": 20.42,
+        "high_contrast_gain_pct": 28.9,
+        "flat_change_mae_8bit": 0.291,
+        "flat_change_99pct_8bit": 2.0,
+        "mean_brightness_delta": 0.2447
+      },
+      "lettering": {
+        "edge_gain_pct": 20.47,
+        "high_contrast_gain_pct": 35.63,
+        "flat_change_mae_8bit": 0.132,
+        "flat_change_99pct_8bit": 1.0,
+        "mean_brightness_delta": -0.2057
+      },
+      "small_figures": {
+        "edge_gain_pct": 21.68,
+        "high_contrast_gain_pct": 35.83,
+        "flat_change_mae_8bit": 0.069,
+        "flat_change_99pct_8bit": 1.07,
+        "mean_brightness_delta": -0.0686
+      }
+    },
+    "20": {
+      "face": {
+        "edge_gain_pct": 20.69,
+        "high_contrast_gain_pct": 29.19,
+        "flat_change_mae_8bit": 0.283,
+        "flat_change_99pct_8bit": 2.0,
+        "mean_brightness_delta": 0.2415
+      },
+      "lettering": {
+        "edge_gain_pct": 20.55,
+        "high_contrast_gain_pct": 36.16,
+        "flat_change_mae_8bit": 0.125,
+        "flat_change_99pct_8bit": 1.0,
+        "mean_brightness_delta": -0.1998
+      },
+      "small_figures": {
+        "edge_gain_pct": 21.81,
+        "high_contrast_gain_pct": 36.05,
+        "flat_change_mae_8bit": 0.066,
+        "flat_change_99pct_8bit": 1.0,
+        "mean_brightness_delta": -0.0665
+      }
+    },
+    "23": {
+      "face": {
+        "edge_gain_pct": 18.14,
+        "high_contrast_gain_pct": 26.57,
+        "flat_change_mae_8bit": 0.281,
+        "flat_change_99pct_8bit": 2.0,
+        "mean_brightness_delta": 0.2565
+      },
+      "lettering": {
+        "edge_gain_pct": 18.95,
+        "high_contrast_gain_pct": 33.72,
+        "flat_change_mae_8bit": 0.129,
+        "flat_change_99pct_8bit": 1.0,
+        "mean_brightness_delta": -0.2055
+      },
+      "small_figures": {
+        "edge_gain_pct": 19.37,
+        "high_contrast_gain_pct": 33.21,
+        "flat_change_mae_8bit": 0.067,
+        "flat_change_99pct_8bit": 1.07,
+        "mean_brightness_delta": -0.069
+      }
+    },
+    "26": {
+      "face": {
+        "edge_gain_pct": 20.22,
+        "high_contrast_gain_pct": 28.84,
+        "flat_change_mae_8bit": 0.3,
+        "flat_change_99pct_8bit": 2.21,
+        "mean_brightness_delta": 0.2633
+      },
+      "lettering": {
+        "edge_gain_pct": 20.78,
+        "high_contrast_gain_pct": 36.46,
+        "flat_change_mae_8bit": 0.136,
+        "flat_change_99pct_8bit": 1.07,
+        "mean_brightness_delta": -0.2158
+      },
+      "small_figures": {
+        "edge_gain_pct": 21.66,
+        "high_contrast_gain_pct": 36.29,
+        "flat_change_mae_8bit": 0.072,
+        "flat_change_99pct_8bit": 1.21,
+        "mean_brightness_delta": -0.0697
+      }
+    },
+    "27": {
+      "face": {
+        "edge_gain_pct": 21.83,
+        "high_contrast_gain_pct": 30.43,
+        "flat_change_mae_8bit": 0.309,
+        "flat_change_99pct_8bit": 2.28,
+        "mean_brightness_delta": 0.2524
+      },
+      "lettering": {
+        "edge_gain_pct": 21.88,
+        "high_contrast_gain_pct": 37.77,
+        "flat_change_mae_8bit": 0.138,
+        "flat_change_99pct_8bit": 1.21,
+        "mean_brightness_delta": -0.2152
+      },
+      "small_figures": {
+        "edge_gain_pct": 23.33,
+        "high_contrast_gain_pct": 38.14,
+        "flat_change_mae_8bit": 0.074,
+        "flat_change_99pct_8bit": 1.28,
+        "mean_brightness_delta": -0.0692
+      }
+    },
+    "29": {
+      "face": {
+        "edge_gain_pct": 19.11,
+        "high_contrast_gain_pct": 27.78,
+        "flat_change_mae_8bit": 0.299,
+        "flat_change_99pct_8bit": 2.21,
+        "mean_brightness_delta": 0.276
+      },
+      "lettering": {
+        "edge_gain_pct": 20.19,
+        "high_contrast_gain_pct": 35.88,
+        "flat_change_mae_8bit": 0.135,
+        "flat_change_99pct_8bit": 1.07,
+        "mean_brightness_delta": -0.2187
+      },
+      "small_figures": {
+        "edge_gain_pct": 20.59,
+        "high_contrast_gain_pct": 35.26,
+        "flat_change_mae_8bit": 0.072,
+        "flat_change_99pct_8bit": 1.21,
+        "mean_brightness_delta": -0.0712
+      }
+    },
+    "30": {
+      "face": {
+        "edge_gain_pct": 17.56,
+        "high_contrast_gain_pct": 27.16,
+        "flat_change_mae_8bit": 0.184,
+        "flat_change_99pct_8bit": 1.0,
+        "mean_brightness_delta": 0.1549
+      },
+      "lettering": {
+        "edge_gain_pct": 17.45,
+        "high_contrast_gain_pct": 34.6,
+        "flat_change_mae_8bit": 0.096,
+        "flat_change_99pct_8bit": 1.0,
+        "mean_brightness_delta": -0.2028
+      },
+      "small_figures": {
+        "edge_gain_pct": 18.23,
+        "high_contrast_gain_pct": 34.01,
+        "flat_change_mae_8bit": 0.043,
+        "flat_change_99pct_8bit": 0.93,
+        "mean_brightness_delta": -0.072
+      }
+    },
+    "31": {
+      "face": {
+        "edge_gain_pct": 18.21,
+        "high_contrast_gain_pct": 27.46,
+        "flat_change_mae_8bit": 0.305,
+        "flat_change_99pct_8bit": 3.0,
+        "mean_brightness_delta": 0.2325
+      },
+      "lettering": {
+        "edge_gain_pct": 18.36,
+        "high_contrast_gain_pct": 35.74,
+        "flat_change_mae_8bit": 0.137,
+        "flat_change_99pct_8bit": 1.79,
+        "mean_brightness_delta": -0.1933
+      },
+      "small_figures": {
+        "edge_gain_pct": 19.2,
+        "high_contrast_gain_pct": 34.58,
+        "flat_change_mae_8bit": 0.086,
+        "flat_change_99pct_8bit": 2.0,
+        "mean_brightness_delta": -0.0574
+      }
+    },
+    "32": {
+      "face": {
+        "edge_gain_pct": 18.06,
+        "high_contrast_gain_pct": 26.83,
+        "flat_change_mae_8bit": 0.257,
+        "flat_change_99pct_8bit": 2.0,
+        "mean_brightness_delta": 0.2194
+      },
+      "lettering": {
+        "edge_gain_pct": 18.14,
+        "high_contrast_gain_pct": 34.54,
+        "flat_change_mae_8bit": 0.119,
+        "flat_change_99pct_8bit": 1.0,
+        "mean_brightness_delta": -0.1898
+      },
+      "small_figures": {
+        "edge_gain_pct": 18.97,
+        "high_contrast_gain_pct": 33.61,
+        "flat_change_mae_8bit": 0.068,
+        "flat_change_99pct_8bit": 1.07,
+        "mean_brightness_delta": -0.0564
+      }
+    }
+  },
+  "capture_note": "Modes 30–32 measured in an offscreen queue. Duplicate control and mode 29 measurements matched window captures."
+}

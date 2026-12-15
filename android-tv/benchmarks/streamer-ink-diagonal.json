@@ -1,0 +1,109 @@
+{
+  "motion_px_per_frame": [
+    1,
+    1
+  ],
+  "method": "H.264 1080p 24 fps pan made from a 4K monochrome chart. 24 registered 768x432 crops. Edge strength relative to ground truth (100% ideal), other errors in 8-bit limited range luma. Halo p95 measures out-of-range luma beyond the local reference on flats near edges. Shimmer is motion-compensated temporal RMS.",
+  "modes": {
+    "0": {
+      "psnr_db": 23.22247,
+      "edge_rmse": 37.75822,
+      "edge_strength_pct": 54.53551,
+      "flat_near_edge_mae": 4.3258,
+      "halo_p95": 8.65882,
+      "shimmer_rms": 2.99579,
+      "edge_shimmer_rms": 6.19668
+    },
+    "12": {
+      "psnr_db": 24.30785,
+      "edge_rmse": 32.51728,
+      "edge_strength_pct": 68.82877,
+      "flat_near_edge_mae": 8.17013,
+      "halo_p95": 18.96471,
+      "shimmer_rms": 3.90539,
+      "edge_shimmer_rms": 8.1035
+    },
+    "19": {
+      "psnr_db": 24.98826,
+      "edge_rmse": 29.822,
+      "edge_strength_pct": 70.70138,
+      "flat_near_edge_mae": 6.53061,
+      "halo_p95": 14.67059,
+      "shimmer_rms": 3.29188,
+      "edge_shimmer_rms": 6.1475
+    },
+    "20": {
+      "psnr_db": 24.9968,
+      "edge_rmse": 29.84015,
+      "edge_strength_pct": 70.84681,
+      "flat_near_edge_mae": 6.46289,
+      "halo_p95": 15.0,
+      "shimmer_rms": 3.52767,
+      "edge_shimmer_rms": 6.99653
+    },
+    "23": {
+      "psnr_db": 24.91143,
+      "edge_rmse": 30.25092,
+      "edge_strength_pct": 69.13299,
+      "flat_near_edge_mae": 5.88008,
+      "halo_p95": 13.28235,
+      "shimmer_rms": 3.17596,
+      "edge_shimmer_rms": 5.86158
+    },
+    "26": {
+      "psnr_db": 24.98555,
+      "edge_rmse": 29.80738,
+      "edge_strength_pct": 70.62031,
+      "flat_near_edge_mae": 6.48588,
+      "halo_p95": 14.62353,
+      "shimmer_rms": 3.29905,
+      "edge_shimmer_rms": 6.01791
+    },
+    "27": {
+      "psnr_db": 25.0307,
+      "edge_rmse": 29.51912,
+      "edge_strength_pct": 71.73012,
+      "flat_near_edge_mae": 6.97766,
+      "halo_p95": 15.0,
+      "shimmer_rms": 3.37758,
+      "edge_shimmer_rms": 6.20702
+    },
+    "29": {
+      "psnr_db": 24.94954,
+      "edge_rmse": 30.00288,
+      "edge_strength_pct": 69.87923,
+      "flat_near_edge_mae": 6.16074,
+      "halo_p95": 13.81176,
+      "shimmer_rms": 3.2593,
+      "edge_shimmer_rms": 5.87924
+    },
+    "30": {
+      "psnr_db": 24.99448,
+      "edge_rmse": 30.06427,
+      "edge_strength_pct": 69.72967,
+      "flat_near_edge_mae": 5.10374,
+      "halo_p95": 13.0,
+      "shimmer_rms": 3.10007,
+      "edge_shimmer_rms": 5.8787
+    },
+    "31": {
+      "psnr_db": 24.98588,
+      "edge_rmse": 29.84382,
+      "edge_strength_pct": 69.85091,
+      "flat_near_edge_mae": 5.95608,
+      "halo_p95": 13.0,
+      "shimmer_rms": 3.34351,
+      "edge_shimmer_rms": 5.99582
+    },
+    "32": {
+      "psnr_db": 24.94613,
+      "edge_rmse": 30.04574,
+      "edge_strength_pct": 69.37395,
+      "flat_near_edge_mae": 5.98774,
+      "halo_p95": 13.81176,
+      "shimmer_rms": 3.24999,
+      "edge_shimmer_rms": 5.81986
+    }
+  },
+  "capture_note": "Modes 30–32 measured in an offscreen queue. Duplicate control and mode 29 measurements matched window captures."
+}

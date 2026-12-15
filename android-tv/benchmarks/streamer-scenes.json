@@ -1,0 +1,501 @@
+{
+  "method": "EGL RGB back buffer, 709 luma mapped to studio range against 12 crops of the 4K source at frames 16 + 61i. One 768x432 crop per frame. Full code scale 255, nonoverlapping 8x8 population SSIM. Subpixel RMSE subtracts the mean error in each 2x2 cell. Separate runs from timing.",
+  "modes": {
+    "0": {
+      "psnr_db": 32.3385,
+      "ssim_8x8": 0.936432,
+      "ssim_per_frame": [
+        0.997375,
+        0.998615,
+        0.878975,
+        0.977613,
+        0.953554,
+        0.966504,
+        0.982809,
+        0.905974,
+        0.908672,
+        0.84405,
+        0.922145,
+        0.900902
+      ],
+      "contours": {
+        "edge_rmse": 16.3353,
+        "edge_strength_pct": 52.262,
+        "flat_rmse": 3.6522,
+        "flat_near_edge_rmse": 5.8016,
+        "halo_p95": 0.2485
+      },
+      "subpixel_rmse": 3.93361,
+      "mean_luma_error": -0.58133
+    },
+    "7": {
+      "psnr_db": 32.9375,
+      "ssim_8x8": 0.946303,
+      "ssim_per_frame": [
+        0.996883,
+        0.998372,
+        0.898976,
+        0.978702,
+        0.964837,
+        0.965934,
+        0.983475,
+        0.919921,
+        0.924643,
+        0.870956,
+        0.934813,
+        0.918126
+      ],
+      "contours": {
+        "edge_rmse": 14.8387,
+        "edge_strength_pct": 62.655,
+        "flat_rmse": 3.6982,
+        "flat_near_edge_rmse": 5.7407,
+        "halo_p95": 3.1092
+      },
+      "subpixel_rmse": 3.74359,
+      "mean_luma_error": -0.61688
+    },
+    "9": {
+      "psnr_db": 33.0498,
+      "ssim_8x8": 0.949063,
+      "ssim_per_frame": [
+        0.996602,
+        0.998244,
+        0.905281,
+        0.977658,
+        0.967237,
+        0.963254,
+        0.982168,
+        0.922641,
+        0.929392,
+        0.883528,
+        0.937979,
+        0.924767
+      ],
+      "contours": {
+        "edge_rmse": 14.0919,
+        "edge_strength_pct": 70.451,
+        "flat_rmse": 3.7458,
+        "flat_near_edge_rmse": 6.6069,
+        "halo_p95": 6.2107
+      },
+      "subpixel_rmse": 3.63954,
+      "mean_luma_error": -0.64596
+    },
+    "10": {
+      "psnr_db": 33.0441,
+      "ssim_8x8": 0.948977,
+      "ssim_per_frame": [
+        0.996602,
+        0.998244,
+        0.904918,
+        0.977658,
+        0.967242,
+        0.963254,
+        0.982183,
+        0.922501,
+        0.92923,
+        0.883419,
+        0.937859,
+        0.924616
+      ],
+      "contours": {
+        "edge_rmse": 14.1541,
+        "edge_strength_pct": 69.696,
+        "flat_rmse": 3.7458,
+        "flat_near_edge_rmse": 6.5653,
+        "halo_p95": 6.0222
+      },
+      "subpixel_rmse": 3.64512,
+      "mean_luma_error": -0.64847
+    },
+    "11": {
+      "psnr_db": 32.8625,
+      "ssim_8x8": 0.946932,
+      "ssim_per_frame": [
+        0.996556,
+        0.998197,
+        0.90068,
+        0.977343,
+        0.965534,
+        0.963818,
+        0.98214,
+        0.920002,
+        0.925638,
+        0.877084,
+        0.935443,
+        0.920744
+      ],
+      "contours": {
+        "edge_rmse": 14.6929,
+        "edge_strength_pct": 67.168,
+        "flat_rmse": 3.7491,
+        "flat_near_edge_rmse": 6.6304,
+        "halo_p95": 5.9057
+      },
+      "subpixel_rmse": 3.73668,
+      "mean_luma_error": -0.67945
+    },
+    "12": {
+      "psnr_db": 33.0941,
+      "ssim_8x8": 0.949091,
+      "ssim_per_frame": [
+        0.996682,
+        0.998247,
+        0.905832,
+        0.977582,
+        0.967203,
+        0.96298,
+        0.982206,
+        0.922974,
+        0.929386,
+        0.883229,
+        0.938112,
+        0.924661
+      ],
+      "contours": {
+        "edge_rmse": 14.0167,
+        "edge_strength_pct": 70.786,
+        "flat_rmse": 3.694,
+        "flat_near_edge_rmse": 6.4777,
+        "halo_p95": 5.8913
+      },
+      "subpixel_rmse": 3.63215,
+      "mean_luma_error": -0.65471
+    },
+    "19": {
+      "psnr_db": 33.1196,
+      "ssim_8x8": 0.947455,
+      "ssim_per_frame": [
+        0.996658,
+        0.998274,
+        0.905205,
+        0.975981,
+        0.96362,
+        0.961665,
+        0.983602,
+        0.923422,
+        0.926038,
+        0.875691,
+        0.938672,
+        0.920637
+      ],
+      "contours": {
+        "edge_rmse": 13.7369,
+        "edge_strength_pct": 70.638,
+        "flat_rmse": 3.7023,
+        "flat_near_edge_rmse": 5.8017,
+        "halo_p95": 3.2779
+      },
+      "subpixel_rmse": 3.62034,
+      "mean_luma_error": -0.6938
+    },
+    "20": {
+      "psnr_db": 33.1005,
+      "ssim_8x8": 0.947357,
+      "ssim_per_frame": [
+        0.996616,
+        0.998245,
+        0.904917,
+        0.975909,
+        0.963504,
+        0.961694,
+        0.983649,
+        0.92319,
+        0.925856,
+        0.875649,
+        0.93855,
+        0.920512
+      ],
+      "contours": {
+        "edge_rmse": 13.8264,
+        "edge_strength_pct": 70.657,
+        "flat_rmse": 3.6995,
+        "flat_near_edge_rmse": 5.8254,
+        "halo_p95": 3.4682
+      },
+      "subpixel_rmse": 3.63346,
+      "mean_luma_error": -0.69002
+    },
+    "23": {
+      "psnr_db": 33.0926,
+      "ssim_8x8": 0.946895,
+      "ssim_per_frame": [
+        0.996684,
+        0.998285,
+        0.903849,
+        0.976305,
+        0.963284,
+        0.962242,
+        0.983921,
+        0.922703,
+        0.925005,
+        0.873077,
+        0.93807,
+        0.919315
+      ],
+      "contours": {
+        "edge_rmse": 13.8556,
+        "edge_strength_pct": 68.926,
+        "flat_rmse": 3.7027,
+        "flat_near_edge_rmse": 5.6947,
+        "halo_p95": 2.7752
+      },
+      "subpixel_rmse": 3.6366,
+      "mean_luma_error": -0.69446
+    },
+    "26": {
+      "psnr_db": 33.0954,
+      "ssim_8x8": 0.947021,
+      "ssim_per_frame": [
+        0.996654,
+        0.998275,
+        0.904624,
+        0.975556,
+        0.962851,
+        0.961291,
+        0.98349,
+        0.922871,
+        0.925423,
+        0.874958,
+        0.938227,
+        0.920028
+      ],
+      "contours": {
+        "edge_rmse": 13.7701,
+        "edge_strength_pct": 70.783,
+        "flat_rmse": 3.7028,
+        "flat_near_edge_rmse": 5.7974,
+        "halo_p95": 3.2314
+      },
+      "subpixel_rmse": 3.63728,
+      "mean_luma_error": -0.6971
+    },
+    "27": {
+      "psnr_db": 33.1072,
+      "ssim_8x8": 0.947334,
+      "ssim_per_frame": [
+        0.996625,
+        0.99826,
+        0.905444,
+        0.975271,
+        0.96299,
+        0.960853,
+        0.983226,
+        0.923222,
+        0.926055,
+        0.876667,
+        0.93852,
+        0.920868
+      ],
+      "contours": {
+        "edge_rmse": 13.6956,
+        "edge_strength_pct": 72.019,
+        "flat_rmse": 3.7025,
+        "flat_near_edge_rmse": 5.893,
+        "halo_p95": 3.6194
+      },
+      "subpixel_rmse": 3.62712,
+      "mean_luma_error": -0.69654
+    },
+    "29": {
+      "psnr_db": 33.075,
+      "ssim_8x8": 0.94662,
+      "ssim_per_frame": [
+        0.99666,
+        0.998278,
+        0.903837,
+        0.975572,
+        0.962452,
+        0.961435,
+        0.983601,
+        0.922363,
+        0.92477,
+        0.873443,
+        0.937842,
+        0.919188
+      ],
+      "contours": {
+        "edge_rmse": 13.8374,
+        "edge_strength_pct": 70.038,
+        "flat_rmse": 3.7028,
+        "flat_near_edge_rmse": 5.7494,
+        "halo_p95": 2.9872
+      },
+      "subpixel_rmse": 3.65041,
+      "mean_luma_error": -0.69835
+    },
+    "30": {
+      "psnr_db": 33.1205,
+      "ssim_8x8": 0.94697,
+      "ssim_per_frame": [
+        0.997006,
+        0.998411,
+        0.903396,
+        0.979226,
+        0.963283,
+        0.965947,
+        0.986257,
+        0.922513,
+        0.924432,
+        0.86696,
+        0.937981,
+        0.918226
+      ],
+      "contours": {
+        "edge_rmse": 13.8565,
+        "edge_strength_pct": 68.484,
+        "flat_rmse": 3.7114,
+        "flat_near_edge_rmse": 5.4697,
+        "halo_p95": 1.627
+      },
+      "subpixel_rmse": 3.6324,
+      "mean_luma_error": -0.70388
+    },
+    "31": {
+      "psnr_db": 33.1183,
+      "ssim_8x8": 0.947373,
+      "ssim_per_frame": [
+        0.996944,
+        0.998387,
+        0.903964,
+        0.977468,
+        0.963586,
+        0.964199,
+        0.9845,
+        0.922878,
+        0.925646,
+        0.872876,
+        0.938123,
+        0.919906
+      ],
+      "contours": {
+        "edge_rmse": 13.8211,
+        "edge_strength_pct": 69.461,
+        "flat_rmse": 3.7009,
+        "flat_near_edge_rmse": 5.7187,
+        "halo_p95": 2.6865
+      },
+      "subpixel_rmse": 3.64191,
+      "mean_luma_error": -0.69008
+    },
+    "32": {
+      "psnr_db": 33.1085,
+      "ssim_8x8": 0.947483,
+      "ssim_per_frame": [
+        0.996953,
+        0.998397,
+        0.904074,
+        0.977916,
+        0.963959,
+        0.964419,
+        0.984924,
+        0.923024,
+        0.925703,
+        0.872386,
+        0.938303,
+        0.919738
+      ],
+      "contours": {
+        "edge_rmse": 13.8484,
+        "edge_strength_pct": 68.941,
+        "flat_rmse": 3.7014,
+        "flat_near_edge_rmse": 5.6852,
+        "halo_p95": 2.7518
+      },
+      "subpixel_rmse": 3.63832,
+      "mean_luma_error": -0.68883
+    }
+  },
+  "region_method": "4K reference luma gradient above 22 for edges. A 7x7 range below 4 selects smooth pixels. A gradient below 1 and 7x7 range above 56 select near-edge plateaux. Halo p95 measures luma outside the local 7x7 reference range on those plateaux. Strength is a percentage of the reference gradient on edges.",
+  "pixels": {
+    "edge": 157393,
+    "smooth": 1011677,
+    "plateau": 10656
+  },
+  "reference_method": "FFmpeg software luma resampling of the same input. Differences include decoder rounding and RGB conversion. Only the numbered entries are GPU outputs.",
+  "software": {
+    "bilinear": {
+      "psnr_db": 32.3542,
+      "ssim_8x8": 0.936246,
+      "ssim_per_frame": [
+        0.997304,
+        0.998632,
+        0.878925,
+        0.977148,
+        0.953413,
+        0.966118,
+        0.982426,
+        0.905752,
+        0.90853,
+        0.844013,
+        0.921887,
+        0.900811
+      ],
+      "contours": {
+        "edge_rmse": 16.323,
+        "edge_strength_pct": 52.376,
+        "flat_rmse": 3.5623,
+        "flat_near_edge_rmse": 5.8159,
+        "halo_p95": 0.0
+      },
+      "subpixel_rmse": 3.93506,
+      "mean_luma_error": -0.50246
+    },
+    "bicubic": {
+      "psnr_db": 33.0405,
+      "ssim_8x8": 0.947402,
+      "ssim_per_frame": [
+        0.997194,
+        0.998591,
+        0.901671,
+        0.97844,
+        0.965924,
+        0.965236,
+        0.983168,
+        0.921398,
+        0.92644,
+        0.874527,
+        0.936106,
+        0.920133
+      ],
+      "contours": {
+        "edge_rmse": 14.5028,
+        "edge_strength_pct": 64.704,
+        "flat_rmse": 3.5718,
+        "flat_near_edge_rmse": 5.9452,
+        "halo_p95": 4.0
+      },
+      "subpixel_rmse": 3.70316,
+      "mean_luma_error": -0.53248
+    },
+    "lanczos": {
+      "psnr_db": 33.2496,
+      "ssim_8x8": 0.949948,
+      "ssim_per_frame": [
+        0.997159,
+        0.998582,
+        0.907116,
+        0.978459,
+        0.968245,
+        0.964263,
+        0.982936,
+        0.924585,
+        0.930781,
+        0.883039,
+        0.93912,
+        0.925095
+      ],
+      "contours": {
+        "edge_rmse": 13.8502,
+        "edge_strength_pct": 68.635,
+        "flat_rmse": 3.5736,
+        "flat_near_edge_rmse": 5.9486,
+        "halo_p95": 4.0
+      },
+      "subpixel_rmse": 3.59897,
+      "mean_luma_error": -0.53284
+    }
+  },
+  "capture_note": "Modes 30–32 measured in an offscreen queue. Duplicate control and mode 29 measurements matched window captures."
+}

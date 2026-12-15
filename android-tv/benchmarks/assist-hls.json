@@ -1,0 +1,25 @@
+{
+  "method": "Local HLS/fMP4 packaging only. Retimed test clock for 24000/1001. Check each fragment plus init in isolation, verify frames, both packet clocks, PQ primaries and HDR10 static metadata at random access. No HTTP delivery, panel, sound or Media3 testing is implied.",
+  "timings": [
+    {
+      "fps": "24000/1000",
+      "segments": 30,
+      "independent_PQ_starts": 30,
+      "video_pictures": 720,
+      "audio_packets": 1407,
+      "missing_timestamps": 0,
+      "max_first_packet_skew_ms": 18.667,
+      "peak_segment_mbps": 12.731
+    },
+    {
+      "fps": "24000/1001",
+      "segments": 30,
+      "independent_PQ_starts": 30,
+      "video_pictures": 720,
+      "audio_packets": 1408,
+      "missing_timestamps": 0,
+      "max_first_packet_skew_ms": 20.333,
+      "peak_segment_mbps": 12.703
+    }
+  ]
+}
