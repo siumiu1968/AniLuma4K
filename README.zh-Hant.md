@@ -21,6 +21,21 @@ AniLuma4K 將 [Anime4K](https://github.com/bloc97/Anime4K) 的影像修復及升
 
 Apple GPU 路徑會合併可共用輸入的卷積運算，一次寫入四個子像素，並在最後一次讀取後重用臨時紋理。升頻和 HDR 共用 GPU 裝置及中間影像。當 HDR 畫面已接管輸出，播放器便可省去一次全尺寸 SDR 繪製。渲染跟隨影片解碼節奏，暫停時不會持續重畫同一幀。
 
+## Android TV 的 4K 播放實測
+
+從 Android 的顯示紀錄可見，兩部裝置的操作介面都維持在 1080p，獨立影片層則以 **3840 × 2160** 運作。我們用[獨立測試播放器](android-tv/README.zh-Hant.md)播放同一段 1080p SDR 影片，兩部裝置各自在本機升頻至 4K，以 **24 fps 連續播放 61 分鐘**。扣除開首兩秒後，[兩次測試](android-tv/benchmarks/README.md#sustained-playback)都沒有錄得過長的幀間隔，音訊緩衝區亦未曾耗盡。
+
+| 裝置 | 如何輸出 4K 影片 | 預熱後量得的幀數 |
+| --- | --- | ---: |
+| [Android TV](android-tv/benchmarks/playback.json) | 用輕量模型重建亮度細節，將畫面長闊各放大至兩倍，再經電視的 MJPEG 硬件解碼器送到影片層。 | 87,774 |
+| [Google TV Streamer](android-tv/benchmarks/streamer.json) | 用硬件解碼 AVC，再以 OpenGL ES 分兩次沿水平和垂直方向升頻（模式 12）。 | 87,794 |
+
+**電視上的畫面細節**　我們抽取 12 幀動畫，對照原始 4K 畫面。輕量模型的[亮度結構相似度（SSIM）為 0.9588](android-tv/benchmarks/quality.json)，高於雙線性放大（0.9484），低於 Lanczos（0.9627）。分數越接近 1，代表越接近原畫。
+
+**移動中的細線**　Streamer 的模式 12 令輪廓更銳利，但鏡頭平移時線條更容易閃爍。調整濾鏡處理高對比邊緣的方式後，我們從 12 幀 4K 動畫各截取一個區域，[比較結果](android-tv/benchmarks/README.md#accuracy-on-4k-animation)顯示模式 29 的邊緣誤差（RMSE）比雙線性放大低 **15.3%**。另用線條測試圖作水平、垂直和斜向平移，三個方向的閃爍都沒有增加，部分邊緣仍有光暈。模式 29 維持 24 fps 達 26 分 37 秒，之後因顯示器休眠而中斷。
+
+**HDR**　電視以 23.98 fps 連續播放原生 4K HDR10 影片 61 分鐘。Streamer 在本機將 SDR 轉成 HDR 時未能維持 24 fps。改由 [Mac 轉換並透過區域網絡傳送](android-tv/assist/)後，Streamer 在關屏狀態下用 61 分鐘接收及解碼全部 87,840 幀。這次測試只核對解碼端收到的畫面，HDMI 輸出和面板亮度仍待驗證。
+
 ## 用本機影片試播
 
 1. 在 [Releases](https://github.com/siumiu1968/AniLuma4K/releases/latest) 下載 [**AniLuma4K-v0.1.0-browser.zip**](https://github.com/siumiu1968/AniLuma4K/releases/download/v0.1.0/AniLuma4K-v0.1.0-browser.zip) 並解壓縮。

@@ -21,6 +21,21 @@ These are measurements of the integrated player on macOS 27.3 and Chrome 159.0.8
 
 The Apple path combines compatible convolution operations, writes four subpixels together and reuses temporary textures after their last read. The upscaler and HDR renderer share a GPU device and an intermediate image. When HDR owns the output, the player can skip a second full-size SDR presentation. The frame loop follows decoded video frames, so a paused frame costs no continuous redraws.
 
+## 4K playback on Android TV
+
+On both devices, Android reported a 1080p interface and a separate **3840 × 2160 video layer**. Both devices ran our [standalone player](android-tv/) and upscaled the same 1080p SDR clip locally at **24 fps for 61 minutes**. After a two-second warm-up, we measured no long frame gaps or audio buffer underruns in [either run](android-tv/benchmarks/README.md#sustained-playback).
+
+| Device | How we produced 4K video | Steady frames |
+| --- | --- | ---: |
+| [Android TV](android-tv/benchmarks/playback.json) | A small model reconstructed luma at 2× resolution. The TV’s hardware MJPEG decoder sent the frames to the video layer. | 87,774 |
+| [Google TV Streamer](android-tv/benchmarks/streamer.json) | After hardware AVC decoding, mode 12 scaled the image in two OpenGL ES passes, one horizontal and one vertical. | 87,794 |
+
+**Detail on the TV.** We compared 12 frames against the original 4K animation. The lightweight model scored [0.9588 in luma SSIM](android-tv/benchmarks/quality.json), above bilinear scaling (0.9484) and below Lanczos (0.9627). A score closer to 1 indicates a closer match.
+
+**Fine lines in motion.** On the Streamer, mode 12 sharpened outlines but made them shimmer during pans. We adjusted the filter near high-contrast edges. Across [12 crops from a 4K animation](android-tv/benchmarks/README.md#accuracy-on-4k-animation), mode 29 reduced edge error (RMSE) by **15.3%** versus bilinear scaling. A separate test with a moving line pattern showed no increase in shimmer during horizontal, vertical or diagonal pans, though some halos remained. Mode 29 held 24 fps for 26 min 37 s before the display went to sleep.
+
+**HDR.** The TV played native 4K HDR10 at 23.98 fps for 61 minutes. The Streamer fell below 24 fps when converting SDR to HDR locally. When [a Mac converted the clip and streamed it over the local network](android-tv/assist/), the Streamer decoded all 87,840 frames in 61 minutes with the screen off. That test measured frame delivery only. HDMI output and panel brightness remain unverified.
+
 ## Try a local file
 
 1. Download [**AniLuma4K-v0.1.0-browser.zip**](https://github.com/siumiu1968/AniLuma4K/releases/download/v0.1.0/AniLuma4K-v0.1.0-browser.zip) from [Releases](https://github.com/siumiu1968/AniLuma4K/releases/latest) and unzip it.
