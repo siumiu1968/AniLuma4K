@@ -1,12 +1,22 @@
 # Mac-assisted 4K playback
 
-**實驗結果**　同一個屋企網絡內，Mac 連 Wi-Fi，Google TV Streamer 插網線，可以直接傳送 4K HEVC Main10。電視唔需要接收電腦桌面。實驗版用已配對嘅 ADB 交換臨時信任資料，影片經獨立 TLS 連線傳送。用戶配對介面同正式播放器整合仍然待做。
+**Mac App 預覽版**　Mac 和電視接到同一個家居網絡，並登入同一個 Aulama ID。在電視播放支援的影片，從「4K」選擇「Mac 4K HDR」，再在 Mac 輸入電視顯示的六位數字。之後只要開啟 Mac App，電視播放相容影片時便會自動連線。可在「4K」停止協作或解除配對。Mac App 支援廣東話、繁體中文和簡體中文。
 
-**建議用法**　用遙控器選擇電腦，第一次喺兩部裝置核對相同數字。之後自動連線。電腦休眠或網絡不穩時，電視由相同播放位置接手。介面、字幕同彈幕保留喺電視。原生 HDR 直接播放，SDR 預設保留原色。轉成 HDR 嘅效果要由用戶選擇。
+**早期獨立測試**　Mac 連 Wi-Fi，Google TV Streamer 插網線，透過 ADB 交換臨時信任資料，聲畫經獨立 TLS 連線傳送。高畫質模式把 1080p SDR 轉成 4K PQ 串流，連續 61 分鐘傳送 87,840 幀同 171,562 個 AAC 音訊封包。盒子端嘅解碼佇列冇斷流，影片時間戳誤差次數為零。保留原片色彩嘅 23.976 同 24 fps 短測亦通過。呢啲區域網絡測試唔包括 HDMI 顯示、喇叭輸出或面板亮度。
 
-高畫質模式把 1080p SDR 轉成 4K PQ 串流，連續 61 分鐘傳送 87,840 幀同 171,562 個 AAC 音訊封包。盒子端嘅解碼佇列冇斷流，影片時間戳誤差次數為零。保留原片色彩嘅 23.976 同 24 fps 短測亦通過。呢啲區域網絡測試唔包括 HDMI 顯示、喇叭輸出或面板亮度。
+## Mac app preview
 
-## Proposed product flow
+Build with `bash macos/build.sh` from the repository root on Apple Silicon with macOS 15+, Xcode and the Metal tools installed. Open `android-tv/deps/AniLuma4K.app`. For Android TV 14+ with an active 4K HDR10 mode, build the [TV preview](https://github.com/siumiu1968/AulamaAnime_TV/tree/tv/streamer-sr) with `./gradlew -PmacPreview=true :app:assembleRelease`.
+
+Sign in to the same Aulama ID on both devices. On the TV, play a compatible episode and choose **4K → Mac 4K HDR**. Enter the six digits on the Mac. Future playback can reconnect to that Mac automatically. Stop the session or remove the pairing in the TV’s 4K menu.
+
+The preview takes unprotected 1080p AVC SDR at 23.976 or 24 fps, preserves presentation timestamps and returns 3840 × 2160 HEVC Main10 PQ. The TV keeps the audio, subtitles and source URL. Native HDR stays on the TV. If the connection fails, the player attempts to resume the original stream at the current position.
+
+Both devices need internet access for account checks. [Bonjour](https://developer.apple.com/documentation/technotes/tn3179-understanding-local-network-privacy) and [Android NSD](https://developer.android.com/develop/connectivity/wifi/use-nsd) locate the Mac. The TV pins the Mac’s TLS certificate. The Mac checks the TV’s signing key and a fresh account proof. Video travels over local TLS 1.3.
+
+Run `python3 -B macos/tests/link.py android-tv/deps/AniLuma4K.app` with FFmpeg and OpenSSL for loopback checks using synthetic video and simulated accounts. The TV emulator tests inspect the HEVC stream before display. The 61-minute run below used the earlier standalone transport. Visible HDR and speaker sync in the preview remain unverified.
+
+## Playback options
 
 | Option | Best fit | Trade-off |
 | --- | --- | --- |
@@ -14,10 +24,6 @@
 | TV remote and a small Mac menu bar helper | Higher quality from the sofa | Requires one installation and a reliable LAN. The Mac decodes, enhances and encodes the picture once. |
 | Browser alone | Quick SDR setup on supported systems | Check each browser’s [encoder support](https://developer.mozilla.org/en-US/docs/Web/API/VideoEncoder/isConfigSupported_static). Our Chromium test encoded 4K HEVC Main, while the tested Main10 configurations were rejected. |
 | HDMI from the Mac | Direct output without a second lossy encode | Requires a suitable display mode, cable and HDR signal chain. No HDMI comparison was measured. |
-
-Discover helpers through [Bonjour](https://developer.apple.com/documentation/technotes/tn3179-understanding-local-network-privacy) and [Android NSD](https://developer.android.com/develop/connectivity/wifi/use-nsd). Confirm a matching authentication code on both devices, retain trusted keys and allow revocation. Use an authenticated session on a direct local route, including wired clients. Discovery alone grants no access. A web page could handle optional setup. Playback should continue if that page closes.
-
-The TV keeps the source timeline. Send an episode-scoped authorization to the helper only for permitted sources. Keep protected playback in the original player. Target 1-second independently decodable [HLS/fMP4](https://developer.android.com/media/media3/exoplayer/hls) segments over HTTPS, a 2–4 second buffer and copied compatible audio. On seek, cancel the old queue, restart from the previous source keyframe and discard output until the target. Preserve 24 and 24000/1001 fps. On sustained congestion or helper loss, resume locally at the last presented timestamp.
 
 ## What ran
 

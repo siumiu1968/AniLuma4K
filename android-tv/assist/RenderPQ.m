@@ -14,6 +14,7 @@ static size_t totalBytes;
 static void putUint(uint32_t x) {x=htonl(x); if(fwrite(&x,4,1,stdout)!=1)exit(4);}
 #define OK(x) do { OSStatus rc=(x); if(rc){fprintf(stderr,"line=%d rc=%d\n",__LINE__,(int)rc);exit(3);} } while(0)
 #include "stream_audio.h"
+#include "live-avc.h"
 static int written=0;
 static const char startCode[]={0,0,0,1};
 static void nalu(const void *p,size_t n) {
@@ -57,7 +58,8 @@ static void output(void *p,void *ref,OSStatus rc, VTEncodeInfoFlags flags,CMSamp
         if(pipeMode&&written==0){
             if(!iframe || !packet.length||packet.length>65536)exit(4);
             // Low two bits specify the colour and 24000/1001 clocks. Legacy PQ/24 remains zero.
-            putUint(0x41344B50 | (sdr?2:0) | (timeDen==1001));putUint((uint32_t)packet.length);
+            if(!fromTV)putUint(0x41344B50 | (sdr?2:0) | (timeDen==1001));
+            putUint((uint32_t)packet.length);
             if(fwrite(packet.bytes,1,packet.length,stdout)!=packet.length)exit(4);
         }
         CMBlockBufferRef b=CMSampleBufferGetDataBuffer(sample);
@@ -81,10 +83,14 @@ static void output(void *p,void *ref,OSStatus rc, VTEncodeInfoFlags flags,CMSamp
         }
         if(pipeMode){
             if(packet.length>2*1024*1024)exit(7);
-            putUint(written);putUint(iframe);putUint((uint32_t)packet.length);
+            if(fromTV) {
+                uint64_t us=CMTimeConvertScale(CMSampleBufferGetPresentationTimeStamp(sample),1000000,kCMTimeRoundingMethod_Default).value;
+                putUint((uint32_t)(us>>32));putUint((uint32_t)us);
+            }else putUint(written);
+            putUint(iframe);putUint((uint32_t)packet.length);
             if(fwrite(packet.bytes,1,packet.length,stdout)!=packet.length)exit(4);
             totalBytes+=packet.length;
-            writeAudio(written+1);
+            if(!fromTV)writeAudio(written+1);
         }
         written++;
         fflush(stdout);
@@ -106,22 +112,31 @@ static void set(VTCompressionSessionRef encoder,CFStringRef key,id value) {
 #include "contour.h"
 int main(int argc, char **argv) {
  @autoreleasepool {
-    if(argc<5){fprintf(stderr,"RenderPQ frameCount realtime mbps pipe [capture] [light|sdr|quality|sdr-quality] [1000|1001]\n");return 1;}
+    if(argc==2 && !strcmp(argv[1],"--tv")){
+        fromTV=YES;
+        timeDen=readInt();
+        if(timeDen!=1000 && timeDen!=1001)return 4;
+    }
+    if(!fromTV && argc<5){fprintf(stderr,"RenderPQ --tv or RenderPQ frameCount realtime mbps pipe [capture] [light|sdr|quality|sdr-quality] [1000|1001]\n");return 1;}
     if(argc>8 || (argc==8 && strcmp(argv[7],"1000") && strcmp(argv[7],"1001")))return 4;
     if(argc==8)timeDen=atoi(argv[7]);
-    int limit=atoi(argv[1]);double fps=24000./timeDen;BOOL live=atoi(argv[2])!=0;
+    int limit=fromTV?INT_MAX:atoi(argv[1]);
+    double fps=24000./timeDen;
+    BOOL live=!fromTV && atoi(argv[2])!=0;
     const int cycle=timeDen==1001?1024:10752;
     // Optional registered crops for offline compression comparisons only.
     BOOL compare=argc>5 && atoi(argv[5])==2;
-    BOOL enhanced=argc>6 && (!strcmp(argv[6],"quality")||!strcmp(argv[6],"sdr-quality"));
+    BOOL enhanced=fromTV || (argc>6 && (!strcmp(argv[6],"quality")||!strcmp(argv[6],"sdr-quality")));
     if(argc>6 && !enhanced && strcmp(argv[6],"sdr") && strcmp(argv[6],"light"))return 4;
     sdr=argc>6 && strncmp(argv[6],"sdr",3)==0;
     uint32_t mode=sdr|(enhanced?2:0);
     if(compare && (live || atoi(argv[4])!=0))return 4;
-    int bitrate=atoi(argv[3]);pipeMode=atoi(argv[4]);packet=[NSMutableData new];
-    if(limit<1||limit>4000*24||bitrate<5||bitrate>70)return 4;
+    int bitrate=fromTV?40:atoi(argv[3]);
+    pipeMode=fromTV?1:atoi(argv[4]);
+    packet=[NSMutableData new];
+    if(limit<1||(!fromTV && limit>4000*24)||bitrate<5||bitrate>70)return 4;
     if(limit>cycle && !pipeMode)return 4;
-    if(pipeMode){audioADTS=[NSData dataWithContentsOfFile:(timeDen==1001?@"deps/film2398.aac":@"deps/assist.aac")];if(!audioADTS.length)return 17;}
+    if(pipeMode&&!fromTV){audioADTS=[NSData dataWithContentsOfFile:(timeDen==1001?@"deps/film2398.aac":@"deps/assist.aac")];if(!audioADTS.length)return 17;}
     model=[NSData dataWithContentsOfFile:@"assets/aiHdrAgcm.bin"];
     if(!sdr && model.length!=ABYTES)return 6;
     id<MTLDevice> dev=MTLCreateSystemDefaultDevice();
@@ -139,21 +154,24 @@ int main(int argc, char **argv) {
     id<MTLTexture> cube=[dev newTextureWithDescriptor:desc];if(!cube)return 3;
     CVMetalTextureCacheRef cache=NULL;
     OK(CVMetalTextureCacheCreate(NULL,NULL,dev,NULL,&cache));
-    AVURLAsset *asset=[AVURLAsset URLAssetWithURL:[NSURL fileURLWithPath:(timeDen==1001?@"deps/film2398.mp4":@"deps/sr709.mp4")] options:nil];
-    AVAssetTrack *video=[[asset tracksWithMediaType:AVMediaTypeVideo] firstObject];
-    if(!video || video.naturalSize.width!=1920 || video.naturalSize.height!=1080) {fprintf(stderr,"requires 1080p\n");return 2;}
-    AVAssetReader *reader=nil;
-    if(fabs(video.nominalFrameRate-fps)>.002)return 2;
-    CMFormatDescriptionRef fd=(__bridge CMFormatDescriptionRef)video.formatDescriptions.firstObject;
-    if(CMFormatDescriptionGetMediaSubType(fd)!=kCMVideoCodecType_H264)return 2;
-    for(id name in @[(__bridge NSString*)kCMFormatDescriptionExtension_ColorPrimaries,(__bridge NSString*)kCMFormatDescriptionExtension_TransferFunction,(__bridge NSString*)kCMFormatDescriptionExtension_YCbCrMatrix]){
-        if(![(__bridge NSString*)CMFormatDescriptionGetExtension(fd,(__bridge CFStringRef)name) isEqual:@"ITU_R_709_2"]){fprintf(stderr,"SDR BT709 required\n");return 2;}
+    AVURLAsset *asset=nil;AVAssetTrack *video=nil;AVAssetReader *reader=nil;
+    if(!fromTV){
+        asset=[AVURLAsset URLAssetWithURL:[NSURL fileURLWithPath:(timeDen==1001?@"deps/film2398.mp4":@"deps/sr709.mp4")] options:nil];
+        video=[[asset tracksWithMediaType:AVMediaTypeVideo] firstObject];
+        if(!video || video.naturalSize.width!=1920 || video.naturalSize.height!=1080) {fprintf(stderr,"requires 1080p\n");return 2;}
+        if(fabs(video.nominalFrameRate-fps)>.002)return 2;
+        CMFormatDescriptionRef fd=(__bridge CMFormatDescriptionRef)video.formatDescriptions.firstObject;
+        if(CMFormatDescriptionGetMediaSubType(fd)!=kCMVideoCodecType_H264)return 2;
+        for(id name in @[(__bridge NSString*)kCMFormatDescriptionExtension_ColorPrimaries,(__bridge NSString*)kCMFormatDescriptionExtension_TransferFunction,(__bridge NSString*)kCMFormatDescriptionExtension_YCbCrMatrix]){
+            if(![(__bridge NSString*)CMFormatDescriptionGetExtension(fd,(__bridge CFStringRef)name) isEqual:@"ITU_R_709_2"]){fprintf(stderr,"SDR BT709 required\n");return 2;}
+        }
     }
     OSType pix=kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange;
     const BOOL ten=YES;
     NSDictionary *attrs=@{(__bridge NSString*)kCVPixelBufferPixelFormatTypeKey:@(pix),(__bridge NSString*)kCVPixelBufferMetalCompatibilityKey:@YES,(__bridge NSString*)kCVPixelBufferIOSurfacePropertiesKey:@{}};
     AVAssetReaderTrackOutput *track=nil;
-    if(limit>cycle && fabs(CMTimeGetSeconds(video.timeRange.duration)-cycle/fps)>.001)return 4;
+    if(fromTV)startTV(attrs);
+    else if(limit>cycle && fabs(CMTimeGetSeconds(video.timeRange.duration)-cycle/fps)>.001)return 4;
     VTCompressionSessionRef encoder=NULL;
     NSDictionary *spec=@{(__bridge NSString*)kVTVideoEncoderSpecification_RequireHardwareAcceleratedVideoEncoder:@YES};
     NSMutableDictionary *outAttrs=[attrs mutableCopy];
@@ -195,7 +213,7 @@ int main(int argc, char **argv) {
         }
         // 10752 pictures at 24 Hz match 21000 AAC packets. 1024 at 24000/1001 match 2002.
         // Loop the fixture at this common boundary, never reset output PTS.
-        if(count%cycle==0){
+        if(!fromTV && count%cycle==0){
             [reader cancelReading];
             reader=[[AVAssetReader alloc]initWithAsset:asset error:&err];
             track=[[AVAssetReaderTrackOutput alloc]initWithTrack:video outputSettings:attrs];
@@ -203,9 +221,11 @@ int main(int argc, char **argv) {
             [reader addOutput:track];
             if(![reader startReading]) {NSLog(@"%@",reader.error);return 3;}
         }
+        CMTime duration=CMTimeMake(timeDen,24000), pts=CMTimeMultiply(duration,count);
         CMSampleBufferRef sample=[track copyNextSampleBuffer];
-        if(!sample) {if(reader.error)NSLog(@"%@",reader.error);break;}
-        CVPixelBufferRef src=CMSampleBufferGetImageBuffer(sample),dst=NULL;
+        if(!fromTV && !sample) {if(reader.error)NSLog(@"%@",reader.error);break;}
+        CVPixelBufferRef src=fromTV?nextTV(&pts):CMSampleBufferGetImageBuffer(sample),dst=NULL;
+        if(fromTV&&!src)break;
         if(!src || CVPixelBufferGetPixelFormatType(src)!=pix) return 8;
         OK(CVPixelBufferPoolCreatePixelBuffer(NULL,VTCompressionSessionGetPixelBufferPool(encoder),&dst));
         if(!sdr && count%48==0)relight(src,cube);
@@ -224,9 +244,8 @@ int main(int argc, char **argv) {
         gpu+=task.GPUEndTime-task.GPUStartTime;
         if(count==0 && argc>5 && atoi(argv[5])==1)savePlanes(dst);
         if(compare && count%61==(sdr?16:13))saveLuma(dst,count/61,sdr);
-        CMTime duration=CMTimeMake(timeDen,24000);
-        OK(VTCompressionSessionEncodeFrame(encoder,dst,CMTimeMultiply(duration,count),duration,NULL,NULL,NULL));
-        for(int i=0;i<4;i++)CFRelease(tex[i]);CFRelease(dst);CFRelease(sample);
+        OK(VTCompressionSessionEncodeFrame(encoder,dst,pts,duration,NULL,NULL,NULL));
+        for(int i=0;i<4;i++)CFRelease(tex[i]);CFRelease(dst);if(fromTV)CVPixelBufferRelease(src);else CFRelease(sample);
         count++;
         if(count%240==0) fprintf(stderr,"frames=%d elapsed=%.3f GPUavg=%.3fms\n",count,now()-first,gpu*1000/count);
     }
@@ -235,6 +254,12 @@ int main(int argc, char **argv) {
     fprintf(stderr,"HEVC bytes=%zu mean=%.2fMbps LUTs=%d tableMS=%.2f\n",totalBytes,totalBytes*8e-6*fps/fmax(1,written),lutCount,lutSeconds*1000/fmax(lutCount,1));
     if(pipeMode)fprintf(stderr,"sent=%d AAC packets=%u\n",written,audioPackets);
     VTCompressionSessionInvalidate(encoder);CFRelease(encoder);CFRelease(cache);[reader cancelReading];
+    if(fromTV){
+        VTDecompressionSessionInvalidate(decoder);CFRelease(decoder);CFRelease(avc);
+        if(count==0 || count!=written)return 1;
+        putUint(0);putUint(0);putUint(0);putUint(0);
+        return 0;
+    }
     return count==limit&&count==written?0:1;
  }
 }

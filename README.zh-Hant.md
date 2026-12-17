@@ -36,6 +36,8 @@ Apple GPU 路徑會合併可共用輸入的卷積運算，一次寫入四個子�
 
 **HDR**　電視以 23.98 fps 連續播放原生 4K HDR10 影片 61 分鐘。Streamer 在本機將 SDR 轉成 HDR 時未能維持 24 fps。改由 [Mac 轉換並透過區域網絡傳送](android-tv/assist/)後，Streamer 在關屏狀態下用 61 分鐘接收及解碼全部 87,840 幀。這次測試只核對解碼端收到的畫面，HDMI 輸出和面板亮度仍待驗證。
 
+**Mac App 預覽版**　[配對 Mac 和 Android TV](android-tv/assist/) 後，可在家中網絡將支援的 1080p SDR 影片轉成 4K HDR。首次在 Mac 輸入電視顯示的配對碼。之後只要兩邊登入同一個 Aulama ID，電視就會自動連接已配對的 Mac。
+
 ## 用本機影片試播
 
 1. 在 [Releases](https://github.com/siumiu1968/AniLuma4K/releases/latest) 下載 [**AniLuma4K-v0.1.0-browser.zip**](https://github.com/siumiu1968/AniLuma4K/releases/download/v0.1.0/AniLuma4K-v0.1.0-browser.zip) 並解壓縮。

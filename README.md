@@ -36,6 +36,8 @@ On both devices, Android reported a 1080p interface and a separate **3840 × 216
 
 **HDR.** The TV played native 4K HDR10 at 23.98 fps for 61 minutes. The Streamer fell below 24 fps when converting SDR to HDR locally. When [a Mac converted the clip and streamed it over the local network](android-tv/assist/), the Streamer decoded all 87,840 frames in 61 minutes with the screen off. That test measured frame delivery only. HDMI output and panel brightness remain unverified.
 
+**Mac app preview.** [Pair a Mac with Android TV](android-tv/assist/) to convert compatible 1080p SDR video to 4K HDR over your home network. Enter the TV code on the Mac once. The TV reconnects to that Mac when both apps are signed in to the same Aulama ID.
+
 ## Try a local file
 
 1. Download [**AniLuma4K-v0.1.0-browser.zip**](https://github.com/siumiu1968/AniLuma4K/releases/download/v0.1.0/AniLuma4K-v0.1.0-browser.zip) from [Releases](https://github.com/siumiu1968/AniLuma4K/releases/latest) and unzip it.
